@@ -1,0 +1,2505 @@
+<!-- Madiha — Landing Page -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madiha — Landing Page</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#194E34',
+        'meadow-cream': '#E4F6C5',
+        'primary': '#194E34',
+        'on-primary': '#E4F6C5',
+        'secondary': '#E4F6C5',
+        'on-secondary': '#194E34',
+        'surface': '#E4F6C5',
+        'on-surface': '#194E34',
+        'on-surface-variant': '#194E34',
+        'surface-container-low': '#E4F6C5',
+        'surface-container': '#E4F6C5',
+        'surface-container-high': '#D7E9B9',
+        'outline': '#194E34',
+        'outline-variant': '#86976C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Caesar Dressing"', 'sans-serif'],
+        'headline': ['"Mansalva"', 'sans-serif'],
+        'nav': ['"Mansalva"', 'sans-serif'],
+        'subtitle': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Cal Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['142px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '1.25', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-link': ['23px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'subtitle-lg': ['24px', { lineHeight: '1.35', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '1.55', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&amp;family=Cal+Sans&amp;family=Englebert&amp;family=Mansalva&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .layer-base, .layer-reveal {
+      position: absolute;
+      inset: 0;
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+    .layer-base {
+      z-index: 10;
+      background-image: url('https://lh3.googleusercontent.com/aida/ALJJyrDdVHKi_Teuzj9pqASh0y0YH9yaVFBMVEann-HmNGHVWxpguDUcCq4kmvBeGKyvjogJRkUsme-3H2WSRRAtoz7sBrnIGN-3R42vOhfT2PfDDq3hj7MZ9_ZhRkNsiX2076GoehqEPpg0RUUGeXgSJRfcN3QQ377UpNY5nC1vVb2Wu_uBIjdzgCBTvdFvWFDwjrM8blpOo-8lFM_-shlRy1h6eI7IzAl8-eeUkHqCagCiEO2Wx6iRZqg97512');
+    }
+    .layer-reveal {
+      z-index: 20;
+      pointer-events: none;
+      background-image: url('https://lh3.googleusercontent.com/aida/ALJJyrDF37F_sNSkjMmv5VP8S1IYm0OJeH5hD6fZguMhd2cqyuf4lRN-ilicAfT1G0oysqr-Xzydjr0pCWHwKj_pP-O9DHSHihEG_mmGmSBN9L5Fx0iwZQo-X5svKy4s4ZtHcYA1hdG2HwgZF0kTJJBzcxbl9KG23mCFUcCxSTk0f3Ve7wzjYTWNo7eDvZNeuLsJZHrZOH5KwScQoD7b_t2O9euqdGw_N4K84fSwgpIwxnO2Jm61pAeRZdYonydTrlIv0w');
+      -webkit-mask-size: 100% 100%;
+      mask-size: 100% 100%;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+      -webkit-mask-image: radial-gradient(circle 340px at 50% 50%, rgba(255,255,255,1) 0%, rgba(255,255,255,1) 40%, rgba(255,255,255,.75) 60%, rgba(255,255,255,.4) 75%, rgba(255,255,255,.12) 88%, rgba(255,255,255,0) 100%);
+      mask-image: radial-gradient(circle 340px at 50% 50%, rgba(255,255,255,1) 0%, rgba(255,255,255,1) 40%, rgba(255,255,255,.75) 60%, rgba(255,255,255,.4) 75%, rgba(255,255,255,.12) 88%, rgba(255,255,255,0) 100%);
+    }
+    .hero-shadow {
+      filter: drop-shadow(0px 7px 4px rgba(0, 0, 0, 0.25));
+    }
+    .nav-shadow {
+      text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-primary text-meadow-cream m-0 p-0">
+  <div class="relative w-full min-h-[1024px] h-[1024px] overflow-hidden bg-primary" data-stitch-vh="min-h-[1024px]===min-h-screen|||h-[1024px]===h-[100dvh]">
+    <!-- Base & Spotlight Reveal Layers -->
+    <div class="layer-base" aria-hidden="true"></div>
+    <div class="layer-reveal" aria-hidden="true"></div>
+    <div class="absolute inset-0 z-[25] pointer-events-none bg-gradient-to-t from-primary/70 via-primary/15 to-primary/45" aria-hidden="true"></div>
+
+    <!-- Top-Right Navigation -->
+    <header class="relative z-40 flex items-center justify-end px-gutter-lg md:px-[66px] pt-gutter-xl">
+      <nav aria-label="Primary" class="flex flex-wrap items-center justify-end gap-gutter-md md:gap-[27px]">
+        <a href="../madiha-about-page/AboutPage.html" class="font-nav text-nav-link text-meadow-cream nav-shadow opacity-90 hover:opacity-100 transition-opacity duration-state-change">About</a>
+        <a href="../madiha-skills/Skills.html" class="font-nav text-nav-link text-meadow-cream nav-shadow opacity-90 hover:opacity-100 transition-opacity duration-state-change">Skills</a>
+        <a href="../madiha-projects/Projects.html" class="font-nav text-nav-link text-meadow-cream nav-shadow opacity-90 hover:opacity-100 transition-opacity duration-state-change">Projects</a>
+        <a href="../madiha-experience/Experience.html" class="font-nav text-nav-link text-meadow-cream nav-shadow opacity-90 hover:opacity-100 transition-opacity duration-state-change">Experience</a>
+        <a href="../madiha-hobbies/Hobbies.html" class="font-nav text-nav-link text-meadow-cream nav-shadow opacity-90 hover:opacity-100 transition-opacity duration-state-change">Hobbies</a>
+      </nav>
+    </header>
+
+    <!-- Bottom-Left Hero Copy & CTAs -->
+    <main class="relative z-30 h-[calc(1024px-88px)] flex flex-col justify-end px-gutter-lg md:px-[108px] pb-gutter-xl md:pb-[96px] pointer-events-none" data-stitch-vh="h-[calc(1024px-88px)]===h-[calc(100dvh-88px)]">
+      <div class="max-w-[740px] flex flex-col gap-gutter-sm">
+        <div class="hero-shadow flex flex-col">
+          <span class="font-headline text-display-lg-mobile md:text-[99px] leading-none text-meadow-cream">Halo!</span>
+          <div class="flex flex-wrap items-center gap-gutter-md md:gap-gutter-lg -mt-2 md:-mt-4">
+            <span class="font-[&#39;Englebert&#39;,cursive] text-display-lg-mobile md:text-display-lg text-meadow-cream">This is</span>
+            <h1 class="font-display text-[64px] md:text-display-hero text-meadow-cream">Madiha</h1>
+          </div>
+        </div>
+
+        <p class="font-[&#39;Englebert&#39;,cursive] text-[22px] md:text-[29px] leading-[1.35] text-meadow-cream max-w-[720px] nav-shadow mt-gutter-xs">
+          An Individual,<br>
+          Creative Designer and Data Science Student<br>
+          Based in Mumbai
+        </p>
+
+        <div class="flex flex-wrap items-center gap-gutter-md mt-gutter-lg pointer-events-auto">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded-full bg-primary text-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.03] active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-meadow-cream">
+            <span data-design-text-token="label-lg">Let’s Connect</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_outward</span>
+          </button>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded-full bg-secondary text-on-secondary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.03] active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-meadow-cream">
+            <span data-design-text-token="label-lg">Download CV</span>
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const reducedMotion = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+      const SPOTLIGHT_R = 340;
+      const SMOOTHING = reducedMotion ? 1 : 0.10;
+      const mouse = { x: innerWidth / 2, y: innerHeight / 2 };
+      const smooth = { x: innerWidth / 2, y: innerHeight / 2 };
+      let el = document.querySelector('.layer-reveal');
+
+      function paint(x, y) {
+        if (!el || !el.isConnected) el = document.querySelector('.layer-reveal');
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        const cx = Math.round(x - r.left);
+        const cy = Math.round(y - r.top);
+        const mask = `radial-gradient(circle ${SPOTLIGHT_R}px at ${cx}px ${cy}px,` +
+          ` rgba(255,255,255,1) 0%, rgba(255,255,255,1) 40%, rgba(255,255,255,0.75) 60%,` +
+          ` rgba(255,255,255,0.4) 75%, rgba(255,255,255,0.12) 88%, rgba(255,255,255,0) 100%)`;
+        el.style.webkitMaskImage = mask;
+        el.style.maskImage = mask;
+        el.style.webkitMaskSize = '100% 100%';
+        el.style.maskSize = '100% 100%';
+      }
+
+      function frame() {
+        smooth.x += (mouse.x - smooth.x) * SMOOTHING;
+        smooth.y += (mouse.y - smooth.y) * SMOOTHING;
+        paint(smooth.x, smooth.y);
+        requestAnimationFrame(frame);
+      }
+
+      window.addEventListener('pointermove', function (e) {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+      }, { passive: true });
+
+      window.addEventListener('touchmove', function (e) {
+        if (e.touches && e.touches[0]) {
+          mouse.x = e.touches[0].clientX;
+          mouse.y = e.touches[0].clientY;
+        }
+      }, { passive: true });
+
+      paint(smooth.x, smooth.y);
+      requestAnimationFrame(frame);
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- Madiha — About -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madiha — About</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#194E34',
+        'meadow-cream': '#E4F6C5',
+        'primary': '#194E34',
+        'on-primary': '#E4F6C5',
+        'secondary': '#E4F6C5',
+        'on-secondary': '#194E34',
+        'surface': '#E4F6C5',
+        'on-surface': '#194E34',
+        'on-surface-variant': '#194E34',
+        'surface-container-low': '#E4F6C5',
+        'surface-container': '#E4F6C5',
+        'surface-container-high': '#D7E9B9',
+        'outline': '#194E34',
+        'outline-variant': '#86976C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Caesar Dressing"', 'sans-serif'],
+        'headline': ['"Mansalva"', 'sans-serif'],
+        'nav': ['"Mansalva"', 'sans-serif'],
+        'subtitle': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Cal Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['142px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '1.25', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-link': ['23px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'subtitle-lg': ['24px', { lineHeight: '1.35', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '1.55', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&amp;family=Cal+Sans&amp;family=Englebert&amp;family=Mansalva&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes cloudFlow {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    @keyframes cloudFlowSlow {
+      0% { transform: translate3d(-50%, 0, 0); }
+      100% { transform: translate3d(0, 0, 0); }
+    }
+    .cloud-track {
+      animation: cloudFlow 46s linear infinite;
+      will-change: transform;
+    }
+    .cloud-track-slow {
+      animation: cloudFlowSlow 68s linear infinite;
+      will-change: transform;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cloud-track, .cloud-track-slow {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-meadow-cream text-forest-green min-h-[1024px] flex flex-col overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <header class="w-full max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex flex-wrap items-center justify-end gap-gutter-md">
+    <nav aria-label="Primary" class="flex flex-wrap items-center justify-end gap-gutter-md md:gap-[27px]">
+      <a href="../madiha-about-page/AboutPage.html" aria-current="page" class="font-nav text-nav-link text-meadow-cream bg-forest-green px-gutter-md py-gutter-xs rounded-full">About</a>
+      <a href="../madiha-skills/Skills.html" class="font-nav text-nav-link text-forest-green/80 hover:text-forest-green transition-colors duration-state-change">Skills</a>
+      <a href="../madiha-projects/Projects.html" class="font-nav text-nav-link text-forest-green/80 hover:text-forest-green transition-colors duration-state-change">Projects</a>
+      <a href="../madiha-experience/Experience.html" class="font-nav text-nav-link text-forest-green/80 hover:text-forest-green transition-colors duration-state-change">Experience</a>
+      <a href="../madiha-hobbies/Hobbies.html" class="font-nav text-nav-link text-forest-green/80 hover:text-forest-green transition-colors duration-state-change">Hobbies</a>
+    </nav>
+  </header>
+
+  <main class="w-full flex-1 max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-md pb-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+    <!-- Left Column: Expanded Portrait + Tight Circular Skill Pills (No ellipse) -->
+    <section aria-label="Madiha portrait and skills" class="lg:col-span-6 flex items-start justify-center lg:justify-start lg:mt-16">
+      <!-- Desktop Tight Circular Orbit -->
+      <div class="relative w-full max-w-[470px] min-h-[540px] hidden md:flex items-center justify-center">
+        <!-- Center Visual Image -->
+        <div class="w-56 h-72 flex items-center justify-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8lgzoZs1IeblWjLgAMBH7DrIYFMu5uZLT2Mx1Wxi18RhXedUO5oz7lGnSKZV1RngyXpxRPrCK5vO1C3rxGKOO3CTWP259sd2XFxRBKx-Wx9R4sZ0bNoU82ukFusPkP-44VxoptIPLY-3LRY0n7Y0g_1W4hqIiJT3hfzkjc0LBgJ5ze5tm21hbqnVE-iX-C92mSq02ChUj0XObzSmqke0vxaLPgYZYnP65jSF1N3bqJ-vjiLcNsUNdJpDd" alt="Pixel-art illustration of Madiha" class="w-full h-full object-contain mix-blend-multiply">
+        </div>
+
+        <!-- Closer Ring of Skill Buttons (Green & Warm Yellow, Poppins font) -->
+        <button type="button" class="absolute top-12 left-1/2 -translate-x-1/2 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Figma</button>
+        <button type="button" class="absolute top-24 right-4 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">UI / UX Design</button>
+        <button type="button" class="absolute top-48 right-0 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Python</button>
+        <button type="button" class="absolute bottom-44 right-0 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Pandas &amp; NumPy</button>
+        <button type="button" class="absolute bottom-24 right-6 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Scikit-learn</button>
+        <button type="button" class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">SQL</button>
+        <button type="button" class="absolute bottom-24 left-2 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">HTML / CSS / JS</button>
+        <button type="button" class="absolute bottom-44 left-0 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Illustration</button>
+        <button type="button" class="absolute top-48 left-0 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Typography</button>
+        <button type="button" class="absolute top-24 left-4 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Prototyping</button>
+      </div>
+
+      <!-- Mobile Layout: Center Visual + Wrapped Skill Buttons -->
+      <div class="w-full flex flex-col items-center gap-gutter-lg md:hidden">
+        <div class="w-48 h-60 flex items-center justify-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8lgzoZs1IeblWjLgAMBH7DrIYFMu5uZLT2Mx1Wxi18RhXedUO5oz7lGnSKZV1RngyXpxRPrCK5vO1C3rxGKOO3CTWP259sd2XFxRBKx-Wx9R4sZ0bNoU82ukFusPkP-44VxoptIPLY-3LRY0n7Y0g_1W4hqIiJT3hfzkjc0LBgJ5ze5tm21hbqnVE-iX-C92mSq02ChUj0XObzSmqke0vxaLPgYZYnP65jSF1N3bqJ-vjiLcNsUNdJpDd" alt="Pixel-art illustration of Madiha" class="w-full h-full object-contain mix-blend-multiply">
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Figma</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">UI / UX Design</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Illustration</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">Typography</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Prototyping</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">Python</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Pandas &amp; NumPy</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">SQL</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Scikit-learn</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">HTML / CSS / JS</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: About Me Bio, Education (3 Files), and Languages (3 Buttons) -->
+    <section aria-label="About Me, Education, and Languages" class="relative z-10 lg:col-span-6 flex flex-col gap-gutter-lg">
+      <!-- About Me Heading + Englebert Paragraph -->
+      <div class="flex flex-col gap-gutter-sm">
+        <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-forest-green leading-tight">About Me</h1>
+        <p class="font-[&#39;Englebert&#39;,cursive] text-[19px] md:text-[21px] leading-relaxed text-forest-green max-w-prose">
+          Hi, I’m Madiha — a creative designer and data science student based in Mumbai. I love pairing soft, illustrated worlds with clear data storytelling, crafting interfaces and visual systems that feel both thoughtful and expressive.
+        </p>
+      </div>
+
+      <!-- Education: 3 Folder Files -->
+      <div class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-forest-green">Education</h2>
+        <div class="flex flex-col gap-gutter-md">
+          <article class="flex items-center gap-gutter-md">
+            <svg aria-hidden="true" viewBox="0 0 48 40" class="w-12 h-10 shrink-0">
+              <path d="M4 6C4 3.79 5.79 2 8 2H18.5L22.5 7H40C42.21 7 44 8.79 44 11V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V6Z" fill="#E5D55B"></path>
+              <path d="M4 13H44V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V13Z" fill="#194E34"></path>
+            </svg>
+            <div class="flex flex-col">
+              <h3 class="font-body text-[15px] font-semibold text-forest-green">B.Sc. in Data Science &amp; Applications</h3>
+              <p class="font-body text-label-sm italic text-forest-green/80">Mumbai • 2023 — 2026</p>
+            </div>
+          </article>
+
+          <article class="flex items-center gap-gutter-md">
+            <svg aria-hidden="true" viewBox="0 0 48 40" class="w-12 h-10 shrink-0">
+              <path d="M4 6C4 3.79 5.79 2 8 2H18.5L22.5 7H40C42.21 7 44 8.79 44 11V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V6Z" fill="#E5D55B"></path>
+              <path d="M4 13H44V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V13Z" fill="#194E34"></path>
+            </svg>
+            <div class="flex flex-col">
+              <h3 class="font-body text-[15px] font-semibold text-forest-green">Visual Design &amp; Figma Practice</h3>
+              <p class="font-body text-label-sm italic text-forest-green/80">Independent Study • 2022 — Present</p>
+            </div>
+          </article>
+
+          <article class="flex items-center gap-gutter-md">
+            <svg aria-hidden="true" viewBox="0 0 48 40" class="w-12 h-10 shrink-0">
+              <path d="M4 6C4 3.79 5.79 2 8 2H18.5L22.5 7H40C42.21 7 44 8.79 44 11V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V6Z" fill="#E5D55B"></path>
+              <path d="M4 13H44V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V13Z" fill="#194E34"></path>
+            </svg>
+            <div class="flex flex-col">
+              <h3 class="font-body text-[15px] font-semibold text-forest-green">Higher Secondary — Science &amp; Math</h3>
+              <p class="font-body text-label-sm italic text-forest-green/80">Mumbai • 2021 — 2023</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Languages: 3 Pill Buttons/Boxes -->
+      <div class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-forest-green">Languages</h2>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <span class="px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">English — Fluent</span>
+          <span class="px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Hindi — Native</span>
+          <span class="px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Urdu — Conversational</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-0 w-full mt-gutter-lg lg:-mt-56 pt-36 sm:pt-44 lg:pt-[370px] overflow-hidden select-none">
+    <!-- Back Layer: Seamless Slow-Flowing Pink Clouds Across Entire Footer -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-12 sm:bottom-16 lg:bottom-20 w-full overflow-hidden">
+      <div class="cloud-track-slow flex w-[200%] items-end opacity-75">
+        <div class="flex w-1/2 items-end justify-around gap-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[190px] sm:h-[250px] lg:h-[340px] w-1/2 object-contain shrink-0 -mr-12" style="filter: hue-rotate(-14deg) saturate(1.25);">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[210px] sm:h-[270px] lg:h-[370px] w-1/2 object-contain shrink-0 scale-x-[-1] -ml-12" style="filter: hue-rotate(-10deg) saturate(1.2);">
+        </div>
+        <div class="flex w-1/2 items-end justify-around gap-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[190px] sm:h-[250px] lg:h-[340px] w-1/2 object-contain shrink-0 -mr-12" style="filter: hue-rotate(-14deg) saturate(1.25);">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[210px] sm:h-[270px] lg:h-[370px] w-1/2 object-contain shrink-0 scale-x-[-1] -ml-12" style="filter: hue-rotate(-10deg) saturate(1.2);">
+        </div>
+      </div>
+    </div>
+
+    <!-- Front Layer: Seamless Flowing Pastel Pink Clouds Across Entire Footer -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-8 sm:bottom-12 lg:bottom-14 w-full overflow-hidden">
+      <div class="cloud-track flex w-[200%] items-end opacity-90">
+        <div class="flex w-1/2 items-end justify-between">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[160px] sm:h-[210px] lg:h-[290px] w-[42%] object-contain shrink-0" style="filter: hue-rotate(-18deg) saturate(1.3);">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[185px] sm:h-[240px] lg:h-[330px] w-[44%] object-contain shrink-0 scale-x-[-1]" style="filter: hue-rotate(-12deg) saturate(1.25);">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[150px] sm:h-[195px] lg:h-[260px] w-[36%] object-contain shrink-0 -ml-16" style="filter: hue-rotate(-16deg) saturate(1.28);">
+        </div>
+        <div class="flex w-1/2 items-end justify-between">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[160px] sm:h-[210px] lg:h-[290px] w-[42%] object-contain shrink-0" style="filter: hue-rotate(-18deg) saturate(1.3);">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[185px] sm:h-[240px] lg:h-[330px] w-[44%] object-contain shrink-0 scale-x-[-1]" style="filter: hue-rotate(-12deg) saturate(1.25);">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[150px] sm:h-[195px] lg:h-[260px] w-[36%] object-contain shrink-0 -ml-16" style="filter: hue-rotate(-16deg) saturate(1.28);">
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-width painterly meadow horizon extending the illustration's grass edge-to-edge -->
+    <svg aria-hidden="true" viewBox="0 0 1440 160" preserveAspectRatio="none" class="relative z-10 w-full h-24 sm:h-28 md:h-36 block">
+      <path d="M0,96 C240,68 480,104 760,72 C1040,40 1240,24 1440,36 L1440,160 L0,160 Z" fill="#E8DF56"></path>
+      <path d="M0,118 C280,92 540,122 860,94 C1120,72 1300,64 1440,72 L1440,160 L0,160 Z" fill="#9FD148"></path>
+    </svg>
+
+    <!-- Sky-removed clouds, cat, and meadow cutout anchored on the right -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNW1V2BNlBt3MWKpjoOahA6sik8pxqpETO6hDmNzcj3GE46Z0n6AVJswJ_TIoIIkxgkIjnyVOLP_TpMgsLKaAo9gCmSEP-YKN2rEelzwTmLWgq1VZxf2QTbHjqWGnedVb6PZxkyFqKo0pP-EK1CgaYCSq1zGp96osI_VpQk4sGggt1QG-MZ41f-u4CqtJBFytU4TBB_Px5kjS-cBkiASu_EBS6Q6kqeJJSVKN2ZSTmjkkmrYaEFP2ib7vqXksw" alt="Pastel clouds and green meadow illustration" class="pointer-events-none relative z-20 -mt-[230px] sm:-mt-[290px] lg:-mt-[510px] ml-auto mr-0 md:mr-[2%] h-[230px] sm:h-[290px] lg:h-[510px] w-auto max-w-none object-contain block" style="-webkit-mask-image: linear-gradient(to right, transparent 0%, black 14%, black 94%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 14%, black 94%, transparent 100%);">
+  </footer>
+
+
+</body></html>
+
+<!-- Madiha — Skills (Technical) -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madiha — Skills (Technical)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#194E34',
+        'meadow-cream': '#E4F6C5',
+        'primary': '#194E34',
+        'on-primary': '#E4F6C5',
+        'secondary': '#E4F6C5',
+        'on-secondary': '#194E34',
+        'surface': '#E4F6C5',
+        'on-surface': '#194E34',
+        'on-surface-variant': '#194E34',
+        'surface-container-low': '#E4F6C5',
+        'surface-container': '#E4F6C5',
+        'surface-container-high': '#D7E9B9',
+        'outline': '#194E34',
+        'outline-variant': '#86976C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Caesar Dressing"', 'sans-serif'],
+        'headline': ['"Mansalva"', 'sans-serif'],
+        'nav': ['"Mansalva"', 'sans-serif'],
+        'subtitle': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Cal Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['142px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '1.25', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-link': ['23px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'subtitle-lg': ['24px', { lineHeight: '1.35', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '1.55', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&amp;family=Cal+Sans&amp;family=Mansalva&amp;family=Poppins:wght@400;500;600&amp;family=VT323&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .font-terminal { font-family: 'VT323', monospace; }
+    .font-cal-sans { font-family: 'Cal Sans', sans-serif; }
+    .night-bg {
+      background-image: url('https://lh3.googleusercontent.com/aida/ALJJyrD2fktQl3r_k9DvXiokv6BbznQbY2ME2da5AJmR90uNM66oLn-7paZMRewgJ4un432cesuy-Zg7bYvpn0qhQdi1HkDKbLcq8AGZB14AARaBLaNHCzms2rq5uRtEmhb2GcdWxGV_fOTvs1-rRwLujL2oLaFY_EthwK8BZBRXm-uXNZgiLh6eb-zfu731cuUeCTlATyJPbjs8SnHPUrGmDqJ0GkmHJ0itNEv4w5CQdBmbe3Rwq2p14U_zscvdxEJK');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .nav-night-shadow {
+      text-shadow: 0 2px 8px rgba(7, 18, 34, 0.75);
+    }
+    .dock-icon-btn {
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+    .dock-icon-btn:hover {
+      transform: translateY(-4px) scale(1.06);
+    }
+    .dock-icon-btn[aria-current="page"] {
+      transform: translateY(-4px) scale(1.08);
+    }
+    .dock-icon-btn[aria-current="page"] > span:first-child {
+      box-shadow: 0 0 0 3px #E4F6C5, 0 10px 24px rgba(0, 0, 0, 0.55);
+    }
+    .meadow-flower {
+      cursor: pointer;
+      will-change: transform, opacity;
+      filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.45));
+    }
+  </style>
+</head>
+<body class="night-bg text-meadow-cream min-h-[1024px] flex flex-col relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 bg-[#06101E]/20 z-0"></div>
+
+  <!-- Interactive Meadow White Flowers & Petals Layer (Slow Continuous Flow, Fast on Hover) -->
+  <div id="meadow-flowers-layer" aria-hidden="true" class="fixed inset-x-0 bottom-0 h-[450px] z-[5] pointer-events-auto overflow-hidden" data-stitch-vh="h-[450px]===h-[44vh]"></div>
+
+  <!-- Header Navigation (Right-aligned, Name Removed) -->
+  <header class="relative z-10 w-full max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex flex-wrap items-center justify-end gap-gutter-md">
+    <nav aria-label="Primary" class="flex flex-wrap items-center gap-gutter-md md:gap-[27px]">
+      <a href="../madiha-about-page/AboutPage.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">About</a>
+      <a href="../madiha-skills/Skills.html" aria-current="page" class="font-nav text-nav-link text-[#0D2137] bg-meadow-cream px-gutter-md py-gutter-xs rounded-full shadow-md">Skills</a>
+      <a href="../madiha-projects/Projects.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">Projects</a>
+      <a href="../madiha-experience/Experience.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">Experience</a>
+      <a href="../madiha-hobbies/Hobbies.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">Hobbies</a>
+    </nav>
+  </header>
+
+  <!-- Center Dark Translucent Terminal + Bottom 3-Page Icon Dock -->
+  <main class="relative z-10 w-full flex-1 max-w-[1200px] mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex flex-col items-center justify-center gap-gutter-lg pointer-events-none">
+    <section aria-label="Technical Skills terminal window" class="pointer-events-auto w-full max-w-[880px] rounded-2xl overflow-hidden border-2 border-meadow-cream/25 bg-[#0B1728]/75 backdrop-blur-md shadow-[0_28px_70px_rgba(2,8,18,0.65)] text-meadow-cream">
+      <!-- Dark Terminal Title Bar -->
+      <div class="flex items-center justify-between px-5 py-3 bg-[#14253D]/85 border-b-2 border-meadow-cream/20">
+        <span class="font-terminal text-[24px] tracking-wide text-meadow-cream">C:\MADIHA\skills\technical</span>
+        <span aria-hidden="true" class="w-7 h-7 rounded bg-[#E36B6B] border border-white/25 flex items-center justify-center text-white text-sm font-bold leading-none">×</span>
+      </div>
+
+      <!-- Heading -->
+      <div class="px-8 pt-7 pb-3 text-center">
+        <h1 class="font-headline text-[44px] text-meadow-cream tracking-wide">Technical Skills</h1>
+      </div>
+
+      <!-- 8 Standalone Art-Illustrated Logos (No Boxes, Larger Size, Cal Sans) -->
+      <div class="px-6 sm:px-8 pt-5 pb-11 grid grid-cols-2 sm:grid-cols-4 gap-x-5 gap-y-9">
+        <!-- Python -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <path d="M23.8 6C16.2 6 17 9.2 17 9.2V13h7v1.5H13.2C8.8 14.5 6 17.4 6 22.8s2.6 8.2 7.2 8.2H16v-3.8c0-3.1 2.5-5.7 5.7-5.7h8.6c2.5 0 4.2-1.9 4.2-4.3v-6.4C34.5 8 32 6 23.8 6zm-3.5 2.8a1.5 1.5 0 110 3 1.5 1.5 0 010-3z" fill="#4B8BBE"></path>
+            <path d="M24.2 42c7.6 0 6.8-3.2 6.8-3.2V35h-7v-1.5h10.8c4.4 0 7.2-2.9 7.2-8.3s-2.6-8.2-7.2-8.2H32v3.8c0 3.1-2.5 5.7-5.7 5.7h-8.6c-2.5 0-4.2 1.9-4.2 4.3v6.4C13.5 40 16 42 24.2 42zm3.5-2.8a1.5 1.5 0 110-3 1.5 1.5 0 010 3z" fill="#FFD43B"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Python</span>
+        </div>
+
+        <!-- Pandas & NumPy -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <rect x="10" y="10" width="6" height="28" rx="3" fill="#63B3ED"></rect>
+            <rect x="21" y="16" width="6" height="22" rx="3" fill="#FFCA00"></rect>
+            <rect x="32" y="8" width="6" height="30" rx="3" fill="#F687B3"></rect>
+            <circle cx="13" cy="20" r="2.2" fill="#FFF"></circle>
+            <circle cx="35" cy="18" r="2.2" fill="#FFF"></circle>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Pandas &amp; NumPy</span>
+        </div>
+
+        <!-- SQL -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <ellipse cx="24" cy="12" rx="14" ry="5.5" fill="#48BB78"></ellipse>
+            <path d="M10 12v10c0 3 6.3 5.5 14 5.5s14-2.5 14-5.5V12" fill="#38A169"></path>
+            <path d="M10 22v10c0 3 6.3 5.5 14 5.5s14-2.5 14-5.5V22" fill="#2F855A"></path>
+            <ellipse cx="24" cy="12" rx="14" ry="5.5" fill="#9AE6B4"></ellipse>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">SQL</span>
+        </div>
+
+        <!-- Scikit-learn -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <ellipse cx="28" cy="24" rx="14" ry="11" fill="#F89939"></ellipse>
+            <circle cx="17" cy="29" r="9" fill="#3499CD"></circle>
+            <path d="M11 33l23-18" stroke="#FFF" stroke-width="2.5" stroke-linecap="round"></path>
+            <circle cx="24" cy="22" r="2.2" fill="#FFF"></circle>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Scikit-learn</span>
+        </div>
+
+        <!-- HTML / CSS -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <path d="M9 8h30l-2.8 27L24 40l-12.2-5L9 8z" fill="#E34F26"></path>
+            <path d="M24 10v27.5l9.8-3.8L36 10H24z" fill="#EF652A"></path>
+            <path d="M16 17h16l-.5 4H20l.4 4h10.7l-.9 9-6.2 2-6.2-2-.4-4h4l.2 2 2.4.7 2.4-.7.3-3H16.6L16 17z" fill="#FFF"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">HTML / CSS</span>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <path d="M10 9h28l-2.5 26L24 39l-11.5-4L10 9z" fill="#F7DF1E"></path>
+            <text x="24" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#1A202C" font-family="sans-serif">JS</text>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">JavaScript</span>
+        </div>
+
+        <!-- GitHub -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <circle cx="24" cy="24" r="18" fill="#E4F6C5"></circle>
+            <path d="M24 12c-6.6 0-12 5.4-12 12 0 5.3 3.4 9.8 8.2 11.4.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2 1-.3 2-.4 3-.4s2 .1 3 .4c2.3-1.6 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.8-1.6 8.2-6.1 8.2-11.4 0-6.6-5.4-12-12-12z" fill="#0B1728"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">GitHub</span>
+        </div>
+
+        <!-- VS Code -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <path d="M34 7l8 4v26l-8 4-19-14.5L9 31l-3-2.5 9-9-9-9L9 8l6 4.5L34 7z" fill="#007ACC"></path>
+            <path d="M34 7v34l8-4V11l-8-4z" fill="#4299E1"></path>
+            <path d="M15 24l19-17v10L22 24l12 7v10L15 24z" fill="#005A9E" fill-opacity="0.45"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">VS Code</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom 3-Page Icon Dock Outside Terminal (Dark Translucent, Larger) -->
+    <nav aria-label="Skills categories" class="pointer-events-auto flex items-center justify-center gap-7 px-7 py-3.5 rounded-2xl bg-[#0B1728]/75 backdrop-blur-md border border-meadow-cream/20 shadow-xl">
+      <a href="../madiha-skills/Skills.html" aria-current="page" class="dock-icon-btn flex flex-col items-center gap-1.5 group focus-visible:ring-2 focus-visible:ring-meadow-cream rounded-xl">
+        <span class="w-14 h-14 rounded-xl bg-[#2B6CB0] border-2 border-white/30 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 28 28" class="w-7 h-7" aria-hidden="true">
+            <path d="M10 9L5 14l5 5M18 9l5 5-5 5" fill="none" stroke="#E4F6C5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </span>
+        <span class="font-cal-sans text-[13px] tracking-wide text-meadow-cream">Technical</span>
+      </a>
+
+      <a href="../madiha-skills-personal/SkillsPersonal.html" class="dock-icon-btn flex flex-col items-center gap-1.5 group focus-visible:ring-2 focus-visible:ring-meadow-cream rounded-xl">
+        <span class="w-14 h-14 rounded-xl bg-[#38A169] border-2 border-white/30 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 28 28" class="w-7 h-7" aria-hidden="true">
+            <circle cx="14" cy="10" r="4" fill="#E4F6C5"></circle>
+            <path d="M7 22c0-3.5 3.1-6 7-6s7 2.5 7 6" fill="none" stroke="#E4F6C5" stroke-width="2.4" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="font-cal-sans text-[13px] tracking-wide text-meadow-cream/80 group-hover:text-meadow-cream">Personal</span>
+      </a>
+
+      <a href="../madiha-skills-design/SkillsDesign.html" class="dock-icon-btn flex flex-col items-center gap-1.5 group focus-visible:ring-2 focus-visible:ring-meadow-cream rounded-xl">
+        <span class="w-14 h-14 rounded-xl bg-[#D69E2E] border-2 border-white/30 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 28 28" class="w-7 h-7" aria-hidden="true">
+            <path d="M6 22l2.5-6.5L18 6l4 4-9.5 9.5L6 22z" fill="#FFFFF0"></path>
+          </svg>
+        </span>
+        <span class="font-cal-sans text-[13px] tracking-wide text-meadow-cream/80 group-hover:text-meadow-cream">Design</span>
+      </a>
+    </nav>
+  </main>
+
+  <script>
+    (function () {
+      const layer = document.getElementById('meadow-flowers-layer');
+      if (!layer) return;
+
+      const flowers = [
+        { x: 5,  y: 72, s: 26, dur: 13000, delay: -2000, type: 'blossom' },
+        { x: 10, y: 78, s: 22, dur: 15000, delay: -5000, type: 'petal' },
+        { x: 16, y: 70, s: 28, dur: 14000, delay: -7000, type: 'blossom' },
+        { x: 22, y: 82, s: 20, dur: 12500, delay: -1000, type: 'petal' },
+        { x: 29, y: 75, s: 24, dur: 16000, delay: -9000, type: 'blossom' },
+        { x: 37, y: 80, s: 18, dur: 13500, delay: -4000, type: 'petal' },
+        { x: 46, y: 84, s: 22, dur: 14500, delay: -6000, type: 'blossom' },
+        { x: 56, y: 82, s: 20, dur: 15500, delay: -3000, type: 'petal' },
+        { x: 65, y: 85, s: 24, dur: 13000, delay: -8000, type: 'blossom' },
+        { x: 74, y: 83, s: 19, dur: 16500, delay: -2500, type: 'petal' },
+        { x: 83, y: 87, s: 24, dur: 14000, delay: -5500, type: 'blossom' },
+        { x: 92, y: 85, s: 22, dur: 15000, delay: -1500, type: 'petal' },
+        { x: 13, y: 58, s: 16, dur: 17000, delay: -4500, type: 'petal' },
+        { x: 88, y: 64, s: 18, dur: 16000, delay: -7500, type: 'petal' }
+      ];
+
+      const animations = [];
+
+      flowers.forEach((f, idx) => {
+        const el = document.createElement('div');
+        el.className = 'meadow-flower absolute';
+        el.style.left = f.x + '%';
+        el.style.top = f.y + '%';
+        el.style.width = f.s + 'px';
+        el.style.height = f.s + 'px';
+
+        if (f.type === 'blossom') {
+          el.innerHTML = `<svg viewBox="0 0 32 32" class="w-full h-full"><g fill="#F5FCE6" fill-opacity="0.92"><ellipse cx="16" cy="8" rx="4.2" ry="6"/><ellipse cx="16" cy="24" rx="4.2" ry="6"/><ellipse cx="8" cy="16" rx="6" ry="4.2"/><ellipse cx="24" cy="16" rx="6" ry="4.2"/></g><circle cx="16" cy="16" r="3.6" fill="#E4F6C5"/></svg>`;
+        } else {
+          el.innerHTML = `<svg viewBox="0 0 24 24" class="w-full h-full"><path d="M12 3c4 4 6 9 3 14-3 4-9 2-9-3 0-5 3-8 6-11z" fill="#F5FCE6" fill-opacity="0.88"/></svg>`;
+        }
+
+        layer.appendChild(el);
+
+        const dx = idx % 2 === 0 ? 48 : 64;
+        const dy = idx % 3 === 0 ? -24 : -16;
+        const anim = el.animate([
+          { transform: 'translate3d(0px, 0px, 0) rotate(0deg)', opacity: 0.78 },
+          { transform: `translate3d(${dx * 0.5}px, ${dy}px, 0) rotate(${idx % 2 === 0 ? 18 : -18}deg)`, opacity: 1 },
+          { transform: `translate3d(${dx}px, 4px, 0) rotate(${idx % 2 === 0 ? 34 : -34}deg)`, opacity: 0.72 },
+          { transform: `translate3d(${dx * 0.4}px, ${dy * 0.6}px, 0) rotate(${idx % 2 === 0 ? 12 : -12}deg)`, opacity: 0.95 },
+          { transform: 'translate3d(0px, 0px, 0) rotate(0deg)', opacity: 0.78 }
+        ], {
+          duration: f.dur,
+          delay: f.delay,
+          iterations: Infinity,
+          easing: 'ease-in-out'
+        });
+
+        animations.push(anim);
+      });
+
+      const setFlowSpeed = (rate) => {
+        animations.forEach((anim) => {
+          anim.playbackRate = rate;
+        });
+      };
+
+      layer.addEventListener('mouseenter', () => setFlowSpeed(4.5));
+      layer.addEventListener('mouseleave', () => setFlowSpeed(1));
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- Madiha — Skills (Personal) -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madiha — Skills (Personal)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#194E34',
+        'meadow-cream': '#E4F6C5',
+        'primary': '#194E34',
+        'on-primary': '#E4F6C5',
+        'secondary': '#E4F6C5',
+        'on-secondary': '#194E34',
+        'surface': '#E4F6C5',
+        'on-surface': '#194E34',
+        'on-surface-variant': '#194E34',
+        'surface-container-low': '#E4F6C5',
+        'surface-container': '#E4F6C5',
+        'surface-container-high': '#D7E9B9',
+        'outline': '#194E34',
+        'outline-variant': '#86976C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Caesar Dressing"', 'sans-serif'],
+        'headline': ['"Mansalva"', 'sans-serif'],
+        'nav': ['"Mansalva"', 'sans-serif'],
+        'subtitle': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Cal Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['142px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '1.25', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-link': ['23px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'subtitle-lg': ['24px', { lineHeight: '1.35', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '1.55', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&amp;family=Cal+Sans&amp;family=Mansalva&amp;family=Poppins:wght@400;500;600&amp;family=VT323&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .font-terminal { font-family: 'VT323', monospace; }
+    .font-cal-sans { font-family: 'Cal Sans', sans-serif; }
+    .night-bg {
+      background-image: url('https://lh3.googleusercontent.com/aida/ALJJyrD2fktQl3r_k9DvXiokv6BbznQbY2ME2da5AJmR90uNM66oLn-7paZMRewgJ4un432cesuy-Zg7bYvpn0qhQdi1HkDKbLcq8AGZB14AARaBLaNHCzms2rq5uRtEmhb2GcdWxGV_fOTvs1-rRwLujL2oLaFY_EthwK8BZBRXm-uXNZgiLh6eb-zfu731cuUeCTlATyJPbjs8SnHPUrGmDqJ0GkmHJ0itNEv4w5CQdBmbe3Rwq2p14U_zscvdxEJK');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .nav-night-shadow {
+      text-shadow: 0 2px 8px rgba(7, 18, 34, 0.75);
+    }
+    .dock-icon-btn {
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+    .dock-icon-btn:hover {
+      transform: translateY(-4px) scale(1.06);
+    }
+    .dock-icon-btn[aria-current="page"] {
+      transform: translateY(-4px) scale(1.08);
+    }
+    .dock-icon-btn[aria-current="page"] > span:first-child {
+      box-shadow: 0 0 0 3px #E4F6C5, 0 10px 24px rgba(0, 0, 0, 0.55);
+    }
+    .meadow-flower {
+      cursor: pointer;
+      will-change: transform, opacity;
+      filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.45));
+    }
+  </style>
+</head>
+<body class="night-bg text-meadow-cream min-h-[1024px] flex flex-col relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 bg-[#06101E]/20 z-0"></div>
+
+  <!-- Interactive Meadow White Flowers & Petals Layer (Slow Continuous Flow, Fast on Hover) -->
+  <div id="meadow-flowers-layer" aria-hidden="true" class="fixed inset-x-0 bottom-0 h-[450px] z-[5] pointer-events-auto overflow-hidden" data-stitch-vh="h-[450px]===h-[44vh]"></div>
+
+  <!-- Header Navigation (Right-aligned, Name Removed) -->
+  <header class="relative z-10 w-full max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex flex-wrap items-center justify-end gap-gutter-md">
+    <nav aria-label="Primary" class="flex flex-wrap items-center gap-gutter-md md:gap-[27px]">
+      <a href="../madiha-about-page/AboutPage.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">About</a>
+      <a href="../madiha-skills/Skills.html" aria-current="page" class="font-nav text-nav-link text-[#0D2137] bg-meadow-cream px-gutter-md py-gutter-xs rounded-full shadow-md">Skills</a>
+      <a href="../madiha-projects/Projects.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">Projects</a>
+      <a href="../madiha-experience/Experience.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">Experience</a>
+      <a href="../madiha-hobbies/Hobbies.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">Hobbies</a>
+    </nav>
+  </header>
+
+  <!-- Center Dark Translucent Terminal + Bottom 3-Page Icon Dock -->
+  <main class="relative z-10 w-full flex-1 max-w-[1200px] mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex flex-col items-center justify-center gap-gutter-lg pointer-events-none">
+    <section aria-label="Personal Skills terminal window" class="pointer-events-auto w-full max-w-[880px] rounded-2xl overflow-hidden border-2 border-meadow-cream/25 bg-[#0B1728]/75 backdrop-blur-md shadow-[0_28px_70px_rgba(2,8,18,0.65)] text-meadow-cream">
+      <!-- Dark Terminal Title Bar -->
+      <div class="flex items-center justify-between px-5 py-3 bg-[#14253D]/85 border-b-2 border-meadow-cream/20">
+        <span class="font-terminal text-[24px] tracking-wide text-meadow-cream">C:\MADIHA\skills\personal</span>
+        <span aria-hidden="true" class="w-7 h-7 rounded bg-[#E36B6B] border border-white/25 flex items-center justify-center text-white text-sm font-bold leading-none">×</span>
+      </div>
+
+      <!-- Heading -->
+      <div class="px-8 pt-7 pb-3 text-center">
+        <h1 class="font-headline text-[44px] text-meadow-cream tracking-wide">Personal Skills</h1>
+      </div>
+
+      <!-- 8 Standalone Art-Illustrated Logos (No Boxes, No Heart, Larger Size, Cal Sans) -->
+      <div class="px-8 sm:px-14 pt-5 pb-11 grid grid-cols-2 sm:grid-cols-4 gap-x-8 gap-y-9">
+        <!-- Storytelling -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <path d="M8 10h24a4 4 0 014 4v14a4 4 0 01-4 4H18l-8 6v-6H8a4 4 0 01-4-4V14a4 4 0 014-4z" fill="#F6AD55"></path>
+            <circle cx="14" cy="21" r="2.2" fill="#FFF"></circle>
+            <circle cx="20" cy="21" r="2.2" fill="#FFF"></circle>
+            <circle cx="26" cy="21" r="2.2" fill="#FFF"></circle>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Storytelling</span>
+        </div>
+
+        <!-- Problem Solving -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <path d="M24 6a12 12 0 00-7 21.7V34h14v-6.3A12 12 0 0024 6z" fill="#ECC94B"></path>
+            <rect x="18" y="36" width="12" height="5" rx="2" fill="#CBD5E0"></rect>
+            <path d="M24 14v8m-4-4h8" stroke="#1A202C" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Problem Solving</span>
+        </div>
+
+        <!-- Collaboration -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <circle cx="17" cy="17" r="5.5" fill="#63B3ED"></circle>
+            <circle cx="31" cy="17" r="5.5" fill="#68D391"></circle>
+            <path d="M8 36c0-5 4-9 9-9s9 4 9 9" fill="#90CDF4"></path>
+            <path d="M22 36c0-5 4-9 9-9s9 4 9 9" fill="#9AE6B4"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Collaboration</span>
+        </div>
+
+        <!-- Visual Thinking -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <path d="M5 24s7.5-11 19-11 19 11 19 11-7.5 11-19 11S5 24 5 24z" fill="#9F7AEA"></path>
+            <circle cx="24" cy="24" r="6" fill="#FAF5FF"></circle>
+            <circle cx="24" cy="24" r="3" fill="#44337A"></circle>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Visual Thinking</span>
+        </div>
+
+        <!-- Adaptability -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <circle cx="24" cy="24" r="15" fill="#38B2AC"></circle>
+            <path d="M16 20a9 9 0 0114.5-4M32 28a9 9 0 01-14.5 4" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round"></path>
+            <path d="M31 11v6h-6M17 37v-6h6" fill="none" stroke="#F6E05E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Adaptability</span>
+        </div>
+
+        <!-- Communication -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <rect x="7" y="10" width="24" height="18" rx="5" fill="#F687B3"></rect>
+            <rect x="19" y="20" width="22" height="16" rx="5" fill="#FED7E2"></rect>
+            <path d="M24 27h12M24 31h8" stroke="#702459" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Communication</span>
+        </div>
+
+        <!-- Time Mastery -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <circle cx="24" cy="24" r="16" fill="#4299E1"></circle>
+            <circle cx="24" cy="24" r="12" fill="#EBF8FF"></circle>
+            <path d="M24 16v8l5 4" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Time Mastery</span>
+        </div>
+
+        <!-- Curiosity -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <path d="M24 6l4.5 13.5L42 24l-13.5 4.5L24 42l-4.5-13.5L6 24l13.5-4.5L24 6z" fill="#ECC94B"></path>
+            <path d="M24 12l2.8 8.2L35 24l-8.2 2.8L24 35l-2.8-8.2L13 24l8.2-2.8L24 12z" fill="#FFFFF0"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Curiosity</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom 3-Page Icon Dock Outside Terminal -->
+    <nav aria-label="Skills categories" class="pointer-events-auto flex items-center justify-center gap-7 px-7 py-3.5 rounded-2xl bg-[#0B1728]/75 backdrop-blur-md border border-meadow-cream/20 shadow-xl">
+      <a href="../madiha-skills/Skills.html" class="dock-icon-btn flex flex-col items-center gap-1.5 group focus-visible:ring-2 focus-visible:ring-meadow-cream rounded-xl">
+        <span class="w-14 h-14 rounded-xl bg-[#2B6CB0] border-2 border-white/30 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 28 28" class="w-7 h-7" aria-hidden="true">
+            <path d="M10 9L5 14l5 5M18 9l5 5-5 5" fill="none" stroke="#E4F6C5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </span>
+        <span class="font-cal-sans text-[13px] tracking-wide text-meadow-cream/80 group-hover:text-meadow-cream">Technical</span>
+      </a>
+
+      <a href="../madiha-skills-personal/SkillsPersonal.html" aria-current="page" class="dock-icon-btn flex flex-col items-center gap-1.5 group focus-visible:ring-2 focus-visible:ring-meadow-cream rounded-xl">
+        <span class="w-14 h-14 rounded-xl bg-[#38A169] border-2 border-white/30 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 28 28" class="w-7 h-7" aria-hidden="true">
+            <circle cx="14" cy="10" r="4" fill="#E4F6C5"></circle>
+            <path d="M7 22c0-3.5 3.1-6 7-6s7 2.5 7 6" fill="none" stroke="#E4F6C5" stroke-width="2.4" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="font-cal-sans text-[13px] tracking-wide text-meadow-cream">Personal</span>
+      </a>
+
+      <a href="../madiha-skills-design/SkillsDesign.html" class="dock-icon-btn flex flex-col items-center gap-1.5 group focus-visible:ring-2 focus-visible:ring-meadow-cream rounded-xl">
+        <span class="w-14 h-14 rounded-xl bg-[#D69E2E] border-2 border-white/30 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 28 28" class="w-7 h-7" aria-hidden="true">
+            <path d="M6 22l2.5-6.5L18 6l4 4-9.5 9.5L6 22z" fill="#FFFFF0"></path>
+          </svg>
+        </span>
+        <span class="font-cal-sans text-[13px] tracking-wide text-meadow-cream/80 group-hover:text-meadow-cream">Design</span>
+      </a>
+    </nav>
+  </main>
+
+  <script>
+    (function () {
+      const layer = document.getElementById('meadow-flowers-layer');
+      if (!layer) return;
+
+      const flowers = [
+        { x: 5,  y: 72, s: 26, dur: 13000, delay: -2000, type: 'blossom' },
+        { x: 10, y: 78, s: 22, dur: 15000, delay: -5000, type: 'petal' },
+        { x: 16, y: 70, s: 28, dur: 14000, delay: -7000, type: 'blossom' },
+        { x: 22, y: 82, s: 20, dur: 12500, delay: -1000, type: 'petal' },
+        { x: 29, y: 75, s: 24, dur: 16000, delay: -9000, type: 'blossom' },
+        { x: 37, y: 80, s: 18, dur: 13500, delay: -4000, type: 'petal' },
+        { x: 46, y: 84, s: 22, dur: 14500, delay: -6000, type: 'blossom' },
+        { x: 56, y: 82, s: 20, dur: 15500, delay: -3000, type: 'petal' },
+        { x: 65, y: 85, s: 24, dur: 13000, delay: -8000, type: 'blossom' },
+        { x: 74, y: 83, s: 19, dur: 16500, delay: -2500, type: 'petal' },
+        { x: 83, y: 87, s: 24, dur: 14000, delay: -5500, type: 'blossom' },
+        { x: 92, y: 85, s: 22, dur: 15000, delay: -1500, type: 'petal' },
+        { x: 13, y: 58, s: 16, dur: 17000, delay: -4500, type: 'petal' },
+        { x: 88, y: 64, s: 18, dur: 16000, delay: -7500, type: 'petal' }
+      ];
+
+      const animations = [];
+
+      flowers.forEach((f, idx) => {
+        const el = document.createElement('div');
+        el.className = 'meadow-flower absolute';
+        el.style.left = f.x + '%';
+        el.style.top = f.y + '%';
+        el.style.width = f.s + 'px';
+        el.style.height = f.s + 'px';
+
+        if (f.type === 'blossom') {
+          el.innerHTML = `<svg viewBox="0 0 32 32" class="w-full h-full"><g fill="#F5FCE6" fill-opacity="0.92"><ellipse cx="16" cy="8" rx="4.2" ry="6"/><ellipse cx="16" cy="24" rx="4.2" ry="6"/><ellipse cx="8" cy="16" rx="6" ry="4.2"/><ellipse cx="24" cy="16" rx="6" ry="4.2"/></g><circle cx="16" cy="16" r="3.6" fill="#E4F6C5"/></svg>`;
+        } else {
+          el.innerHTML = `<svg viewBox="0 0 24 24" class="w-full h-full"><path d="M12 3c4 4 6 9 3 14-3 4-9 2-9-3 0-5 3-8 6-11z" fill="#F5FCE6" fill-opacity="0.88"/></svg>`;
+        }
+
+        layer.appendChild(el);
+
+        const dx = idx % 2 === 0 ? 48 : 64;
+        const dy = idx % 3 === 0 ? -24 : -16;
+        const anim = el.animate([
+          { transform: 'translate3d(0px, 0px, 0) rotate(0deg)', opacity: 0.78 },
+          { transform: `translate3d(${dx * 0.5}px, ${dy}px, 0) rotate(${idx % 2 === 0 ? 18 : -18}deg)`, opacity: 1 },
+          { transform: `translate3d(${dx}px, 4px, 0) rotate(${idx % 2 === 0 ? 34 : -34}deg)`, opacity: 0.72 },
+          { transform: `translate3d(${dx * 0.4}px, ${dy * 0.6}px, 0) rotate(${idx % 2 === 0 ? 12 : -12}deg)`, opacity: 0.95 },
+          { transform: 'translate3d(0px, 0px, 0) rotate(0deg)', opacity: 0.78 }
+        ], {
+          duration: f.dur,
+          delay: f.delay,
+          iterations: Infinity,
+          easing: 'ease-in-out'
+        });
+
+        animations.push(anim);
+      });
+
+      const setFlowSpeed = (rate) => {
+        animations.forEach((anim) => {
+          anim.playbackRate = rate;
+        });
+      };
+
+      layer.addEventListener('mouseenter', () => setFlowSpeed(4.5));
+      layer.addEventListener('mouseleave', () => setFlowSpeed(1));
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- Madiha — Skills (Design) -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madiha — Skills (Design)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#194E34',
+        'meadow-cream': '#E4F6C5',
+        'primary': '#194E34',
+        'on-primary': '#E4F6C5',
+        'secondary': '#E4F6C5',
+        'on-secondary': '#194E34',
+        'surface': '#E4F6C5',
+        'on-surface': '#194E34',
+        'on-surface-variant': '#194E34',
+        'surface-container-low': '#E4F6C5',
+        'surface-container': '#E4F6C5',
+        'surface-container-high': '#D7E9B9',
+        'outline': '#194E34',
+        'outline-variant': '#86976C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Caesar Dressing"', 'sans-serif'],
+        'headline': ['"Mansalva"', 'sans-serif'],
+        'nav': ['"Mansalva"', 'sans-serif'],
+        'subtitle': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Cal Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['142px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '1.25', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-link': ['23px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'subtitle-lg': ['24px', { lineHeight: '1.35', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '1.55', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&amp;family=Cal+Sans&amp;family=Mansalva&amp;family=Poppins:wght@400;500;600&amp;family=VT323&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .font-terminal { font-family: 'VT323', monospace; }
+    .font-cal-sans { font-family: 'Cal Sans', sans-serif; }
+    .night-bg {
+      background-image: url('https://lh3.googleusercontent.com/aida/ALJJyrD2fktQl3r_k9DvXiokv6BbznQbY2ME2da5AJmR90uNM66oLn-7paZMRewgJ4un432cesuy-Zg7bYvpn0qhQdi1HkDKbLcq8AGZB14AARaBLaNHCzms2rq5uRtEmhb2GcdWxGV_fOTvs1-rRwLujL2oLaFY_EthwK8BZBRXm-uXNZgiLh6eb-zfu731cuUeCTlATyJPbjs8SnHPUrGmDqJ0GkmHJ0itNEv4w5CQdBmbe3Rwq2p14U_zscvdxEJK');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .nav-night-shadow {
+      text-shadow: 0 2px 8px rgba(7, 18, 34, 0.75);
+    }
+    .dock-icon-btn {
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+    .dock-icon-btn:hover {
+      transform: translateY(-4px) scale(1.06);
+    }
+    .dock-icon-btn[aria-current="page"] {
+      transform: translateY(-4px) scale(1.08);
+    }
+    .dock-icon-btn[aria-current="page"] > span:first-child {
+      box-shadow: 0 0 0 3px #E4F6C5, 0 10px 24px rgba(0, 0, 0, 0.55);
+    }
+    .meadow-flower {
+      cursor: pointer;
+      will-change: transform, opacity;
+      filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.45));
+    }
+  </style>
+</head>
+<body class="night-bg text-meadow-cream min-h-[1024px] flex flex-col relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 bg-[#06101E]/20 z-0"></div>
+
+  <!-- Interactive Meadow White Flowers & Petals Layer (Slow Continuous Flow, Fast on Hover) -->
+  <div id="meadow-flowers-layer" aria-hidden="true" class="fixed inset-x-0 bottom-0 h-[450px] z-[5] pointer-events-auto overflow-hidden" data-stitch-vh="h-[450px]===h-[44vh]"></div>
+
+  <!-- Header Navigation (Right-aligned, Name Removed) -->
+  <header class="relative z-10 w-full max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex flex-wrap items-center justify-end gap-gutter-md">
+    <nav aria-label="Primary" class="flex flex-wrap items-center gap-gutter-md md:gap-[27px]">
+      <a href="../madiha-about-page/AboutPage.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">About</a>
+      <a href="../madiha-skills/Skills.html" aria-current="page" class="font-nav text-nav-link text-[#0D2137] bg-meadow-cream px-gutter-md py-gutter-xs rounded-full shadow-md">Skills</a>
+      <a href="../madiha-projects/Projects.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">Projects</a>
+      <a href="../madiha-experience/Experience.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">Experience</a>
+      <a href="../madiha-hobbies/Hobbies.html" class="font-nav text-nav-link text-meadow-cream/85 hover:text-meadow-cream nav-night-shadow transition-colors duration-state-change">Hobbies</a>
+    </nav>
+  </header>
+
+  <!-- Center Dark Translucent Terminal + Bottom 3-Page Icon Dock -->
+  <main class="relative z-10 w-full flex-1 max-w-[1200px] mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex flex-col items-center justify-center gap-gutter-lg pointer-events-none">
+    <section aria-label="Design Skills terminal window" class="pointer-events-auto w-full max-w-[880px] rounded-2xl overflow-hidden border-2 border-meadow-cream/25 bg-[#0B1728]/75 backdrop-blur-md shadow-[0_28px_70px_rgba(2,8,18,0.65)] text-meadow-cream">
+      <!-- Dark Terminal Title Bar -->
+      <div class="flex items-center justify-between px-5 py-3 bg-[#14253D]/85 border-b-2 border-meadow-cream/20">
+        <span class="font-terminal text-[24px] tracking-wide text-meadow-cream">C:\MADIHA\skills\design</span>
+        <span aria-hidden="true" class="w-7 h-7 rounded bg-[#E36B6B] border border-white/25 flex items-center justify-center text-white text-sm font-bold leading-none">×</span>
+      </div>
+
+      <!-- Heading -->
+      <div class="px-8 pt-7 pb-3 text-center">
+        <h1 class="font-headline text-[44px] text-meadow-cream tracking-wide">Design Skills</h1>
+      </div>
+
+      <!-- 8 Standalone Art-Illustrated Logos (No Boxes, Larger Size, Cal Sans) -->
+      <div class="px-8 sm:px-14 pt-5 pb-11 grid grid-cols-2 sm:grid-cols-4 gap-x-8 gap-y-9">
+        <!-- Figma -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <circle cx="19" cy="12" r="6" fill="#F24E1E"></circle>
+            <circle cx="30" cy="12" r="6" fill="#FF7262"></circle>
+            <circle cx="19" cy="24" r="6" fill="#A259FF"></circle>
+            <circle cx="30" cy="24" r="6" fill="#1ABCFE"></circle>
+            <circle cx="19" cy="36" r="6" fill="#0ACF83"></circle>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Figma</span>
+        </div>
+
+        <!-- UI / UX Design -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <rect x="6" y="10" width="36" height="28" rx="4" fill="#4299E1"></rect>
+            <rect x="11" y="15" width="10" height="18" rx="2" fill="#1A365D"></rect>
+            <rect x="24" y="15" width="13" height="8" rx="2" fill="#F6E05E"></rect>
+            <rect x="24" y="25" width="13" height="8" rx="2" fill="#9AE6B4"></rect>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">UI / UX Design</span>
+        </div>
+
+        <!-- Illustration -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <path d="M9 39l4.5-12L31 9.5 38.5 17 21 34.5 9 39z" fill="#ED64A6"></path>
+            <path d="M27.5 13l7.5 7.5" stroke="#FFF" stroke-width="2.5"></path>
+            <path d="M9 39l6-2-4-4-2 6z" fill="#F6E05E"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Illustration</span>
+        </div>
+
+        <!-- Typography -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <circle cx="24" cy="24" r="17" fill="#E4F6C5"></circle>
+            <text x="24" y="31" text-anchor="middle" font-size="22" font-weight="bold" fill="#0B1728" font-family="serif">Aa</text>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Typography</span>
+        </div>
+
+        <!-- Prototyping -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <rect x="8" y="10" width="14" height="22" rx="3" fill="#9F7AEA"></rect>
+            <rect x="26" y="16" width="14" height="22" rx="3" fill="#ECC94B"></rect>
+            <path d="M22 21h4" stroke="#E4F6C5" stroke-width="3" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Prototyping</span>
+        </div>
+
+        <!-- Color Systems -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <circle cx="24" cy="24" r="16" fill="#FBD38D"></circle>
+            <circle cx="18" cy="18" r="3.5" fill="#E53E3E"></circle>
+            <circle cx="30" cy="18" r="3.5" fill="#3182CE"></circle>
+            <circle cx="24" cy="30" r="3.5" fill="#38A169"></circle>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Color Systems</span>
+        </div>
+
+        <!-- Wireframing -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <rect x="8" y="10" width="32" height="28" rx="3" fill="#E6FFFA" stroke="#4FD1C5" stroke-width="3"></rect>
+            <path d="M8 18h32M19 18v20" stroke="#319795" stroke-width="3"></path>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Wireframing</span>
+        </div>
+
+        <!-- Canva -->
+        <div class="flex flex-col items-center gap-3 text-center">
+          <svg viewBox="0 0 48 48" class="w-20 h-20 drop-shadow-md" aria-hidden="true">
+            <circle cx="24" cy="24" r="17" fill="#00C4CC"></circle>
+            <text x="24" y="31" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFF" font-family="sans-serif">C</text>
+          </svg>
+          <span class="font-cal-sans text-[21px] tracking-wide text-meadow-cream">Canva</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom 3-Page Icon Dock Outside Terminal -->
+    <nav aria-label="Skills categories" class="pointer-events-auto flex items-center justify-center gap-7 px-7 py-3.5 rounded-2xl bg-[#0B1728]/75 backdrop-blur-md border border-meadow-cream/20 shadow-xl">
+      <a href="../madiha-skills/Skills.html" class="dock-icon-btn flex flex-col items-center gap-1.5 group focus-visible:ring-2 focus-visible:ring-meadow-cream rounded-xl">
+        <span class="w-14 h-14 rounded-xl bg-[#2B6CB0] border-2 border-white/30 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 28 28" class="w-7 h-7" aria-hidden="true">
+            <path d="M10 9L5 14l5 5M18 9l5 5-5 5" fill="none" stroke="#E4F6C5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </span>
+        <span class="font-cal-sans text-[13px] tracking-wide text-meadow-cream/80 group-hover:text-meadow-cream">Technical</span>
+      </a>
+
+      <a href="../madiha-skills-personal/SkillsPersonal.html" class="dock-icon-btn flex flex-col items-center gap-1.5 group focus-visible:ring-2 focus-visible:ring-meadow-cream rounded-xl">
+        <span class="w-14 h-14 rounded-xl bg-[#38A169] border-2 border-white/30 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 28 28" class="w-7 h-7" aria-hidden="true">
+            <circle cx="14" cy="10" r="4" fill="#E4F6C5"></circle>
+            <path d="M7 22c0-3.5 3.1-6 7-6s7 2.5 7 6" fill="none" stroke="#E4F6C5" stroke-width="2.4" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="font-cal-sans text-[13px] tracking-wide text-meadow-cream/80 group-hover:text-meadow-cream">Personal</span>
+      </a>
+
+      <a href="../madiha-skills-design/SkillsDesign.html" aria-current="page" class="dock-icon-btn flex flex-col items-center gap-1.5 group focus-visible:ring-2 focus-visible:ring-meadow-cream rounded-xl">
+        <span class="w-14 h-14 rounded-xl bg-[#D69E2E] border-2 border-white/30 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 28 28" class="w-7 h-7" aria-hidden="true">
+            <path d="M6 22l2.5-6.5L18 6l4 4-9.5 9.5L6 22z" fill="#FFFFF0"></path>
+          </svg>
+        </span>
+        <span class="font-cal-sans text-[13px] tracking-wide text-meadow-cream">Design</span>
+      </a>
+    </nav>
+  </main>
+
+  <script>
+    (function () {
+      const layer = document.getElementById('meadow-flowers-layer');
+      if (!layer) return;
+
+      const flowers = [
+        { x: 5,  y: 72, s: 26, dur: 13000, delay: -2000, type: 'blossom' },
+        { x: 10, y: 78, s: 22, dur: 15000, delay: -5000, type: 'petal' },
+        { x: 16, y: 70, s: 28, dur: 14000, delay: -7000, type: 'blossom' },
+        { x: 22, y: 82, s: 20, dur: 12500, delay: -1000, type: 'petal' },
+        { x: 29, y: 75, s: 24, dur: 16000, delay: -9000, type: 'blossom' },
+        { x: 37, y: 80, s: 18, dur: 13500, delay: -4000, type: 'petal' },
+        { x: 46, y: 84, s: 22, dur: 14500, delay: -6000, type: 'blossom' },
+        { x: 56, y: 82, s: 20, dur: 15500, delay: -3000, type: 'petal' },
+        { x: 65, y: 85, s: 24, dur: 13000, delay: -8000, type: 'blossom' },
+        { x: 74, y: 83, s: 19, dur: 16500, delay: -2500, type: 'petal' },
+        { x: 83, y: 87, s: 24, dur: 14000, delay: -5500, type: 'blossom' },
+        { x: 92, y: 85, s: 22, dur: 15000, delay: -1500, type: 'petal' },
+        { x: 13, y: 58, s: 16, dur: 17000, delay: -4500, type: 'petal' },
+        { x: 88, y: 64, s: 18, dur: 16000, delay: -7500, type: 'petal' }
+      ];
+
+      const animations = [];
+
+      flowers.forEach((f, idx) => {
+        const el = document.createElement('div');
+        el.className = 'meadow-flower absolute';
+        el.style.left = f.x + '%';
+        el.style.top = f.y + '%';
+        el.style.width = f.s + 'px';
+        el.style.height = f.s + 'px';
+
+        if (f.type === 'blossom') {
+          el.innerHTML = `<svg viewBox="0 0 32 32" class="w-full h-full"><g fill="#F5FCE6" fill-opacity="0.92"><ellipse cx="16" cy="8" rx="4.2" ry="6"/><ellipse cx="16" cy="24" rx="4.2" ry="6"/><ellipse cx="8" cy="16" rx="6" ry="4.2"/><ellipse cx="24" cy="16" rx="6" ry="4.2"/></g><circle cx="16" cy="16" r="3.6" fill="#E4F6C5"/></svg>`;
+        } else {
+          el.innerHTML = `<svg viewBox="0 0 24 24" class="w-full h-full"><path d="M12 3c4 4 6 9 3 14-3 4-9 2-9-3 0-5 3-8 6-11z" fill="#F5FCE6" fill-opacity="0.88"/></svg>`;
+        }
+
+        layer.appendChild(el);
+
+        const dx = idx % 2 === 0 ? 48 : 64;
+        const dy = idx % 3 === 0 ? -24 : -16;
+        const anim = el.animate([
+          { transform: 'translate3d(0px, 0px, 0) rotate(0deg)', opacity: 0.78 },
+          { transform: `translate3d(${dx * 0.5}px, ${dy}px, 0) rotate(${idx % 2 === 0 ? 18 : -18}deg)`, opacity: 1 },
+          { transform: `translate3d(${dx}px, 4px, 0) rotate(${idx % 2 === 0 ? 34 : -34}deg)`, opacity: 0.72 },
+          { transform: `translate3d(${dx * 0.4}px, ${dy * 0.6}px, 0) rotate(${idx % 2 === 0 ? 12 : -12}deg)`, opacity: 0.95 },
+          { transform: 'translate3d(0px, 0px, 0) rotate(0deg)', opacity: 0.78 }
+        ], {
+          duration: f.dur,
+          delay: f.delay,
+          iterations: Infinity,
+          easing: 'ease-in-out'
+        });
+
+        animations.push(anim);
+      });
+
+      const setFlowSpeed = (rate) => {
+        animations.forEach((anim) => {
+          anim.playbackRate = rate;
+        });
+      };
+
+      layer.addEventListener('mouseenter', () => setFlowSpeed(4.5));
+      layer.addEventListener('mouseleave', () => setFlowSpeed(1));
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- Madiha — Projects -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madiha — Projects</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#194E34',
+        'meadow-cream': '#E4F6C5',
+        'primary': '#194E34',
+        'on-primary': '#E4F6C5',
+        'secondary': '#E4F6C5',
+        'on-secondary': '#194E34',
+        'surface': '#E4F6C5',
+        'on-surface': '#194E34',
+        'on-surface-variant': '#194E34',
+        'surface-container-low': '#E4F6C5',
+        'surface-container': '#E4F6C5',
+        'surface-container-high': '#D7E9B9',
+        'outline': '#194E34',
+        'outline-variant': '#86976C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Caesar Dressing"', 'sans-serif'],
+        'headline': ['"Mansalva"', 'sans-serif'],
+        'nav': ['"Mansalva"', 'sans-serif'],
+        'subtitle': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Cal Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['142px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '1.25', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-link': ['23px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'subtitle-lg': ['24px', { lineHeight: '1.35', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '1.55', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&amp;family=Cal+Sans&amp;family=Mansalva&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .font-cal-sans { font-family: 'Cal Sans', sans-serif; }
+
+    /* Boatman Oar Swinging & Localized Water Mixing (Top-Left Only) */
+    @keyframes oarLeftSwing {
+      0%, 100% { transform: rotate(-11deg); }
+      50% { transform: rotate(13deg); }
+    }
+    @keyframes oarRightSwing {
+      0%, 100% { transform: rotate(11deg); }
+      50% { transform: rotate(-13deg); }
+    }
+    @keyframes waterMixPulse {
+      0%, 100% { transform: scale(0.86); opacity: 0.35; }
+      50% { transform: scale(1.18); opacity: 0.85; }
+    }
+    .oar-left-anim {
+      transform-origin: 255px 144px;
+      animation: oarLeftSwing 2.6s ease-in-out infinite;
+    }
+    .oar-right-anim {
+      transform-origin: 277px 162px;
+      animation: oarRightSwing 2.6s ease-in-out infinite;
+    }
+    .water-mix-spot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: waterMixPulse 2.6s ease-in-out infinite;
+    }
+    .water-mix-spot-delayed {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: waterMixPulse 2.6s ease-in-out 1.3s infinite;
+    }
+
+    /* Continuous 3-Card Conveyor Motion: Exits Left, Enters Right */
+    @keyframes projectMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: projectMarquee 26s linear infinite;
+    }
+    .marquee-viewport:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    .project-card {
+      width: 340px;
+      flex-shrink: 0;
+      transition: transform 220ms ease, box-shadow 220ms ease;
+    }
+    .project-card:hover {
+      transform: translateY(-6px) scale(1.02);
+    }
+
+    /* Backgroundless Filter Buttons */
+    .filter-tab {
+      background: transparent;
+      border: none;
+      position: relative;
+      transition: color 180ms ease, transform 180ms ease;
+    }
+    .filter-tab::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 2.5px;
+      border-radius: 999px;
+      background-color: #133C73;
+      transform: scaleX(0);
+      transition: transform 200ms ease;
+    }
+    .filter-tab[aria-pressed="true"]::after,
+    .filter-tab:hover::after {
+      transform: scaleX(1);
+    }
+  </style>
+</head>
+<body class="bg-white text-[#0F3566] min-h-[1024px] flex flex-col relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Boatman Illustration Spanning Bottom-Leftmost to Top-Rightmost + Swinging Oars + Localized Water Mixing -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 select-none overflow-hidden">
+    <div class="absolute -bottom-[150px] -left-[40px] w-[1380px] h-[1380px] -rotate-[4deg] origin-bottom-left">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmOwP84ByeNRdtc-yJ8nT3ZTdEuNTlEM2rnQGKLmaQjTSBF1lLitoJTJ6O0ctnYbcglwvcukNKax9HG0MId5ln0n2OiS76NVmapDvR2Eces9-BmUe6KWr4U6oFmmSOEHKe2g3pnUix81NtRNTuOhgP6FztSZIa7AuDvErvfrvvj363_FD6fDj83lKnF-Qveoca8N_A-2DCcAEC1ZQHHkM6xkwEcBlFfvraydtKRtMNUMS_igtIeu_kdERfE4u8" alt class="w-full h-full object-contain">
+      <!-- Animated Oar Handles & Localized Water Ripple Overlay (Locked to Boatman Coordinates) -->
+      <svg viewBox="0 0 360 360" class="absolute inset-0 w-full h-full">
+        <!-- Localized water mixing ripples ONLY around oar-water contact spots -->
+        <g class="water-mix-spot">
+          <ellipse cx="202" cy="126" rx="18" ry="10" fill="none" stroke="#E0F4FF" stroke-width="2.4" stroke-dasharray="10 6"></ellipse>
+          <circle cx="202" cy="126" r="7" fill="#7DD3FC" fill-opacity="0.48"></circle>
+        </g>
+        <g class="water-mix-spot-delayed">
+          <ellipse cx="288" cy="227" rx="18" ry="10" fill="none" stroke="#E0F4FF" stroke-width="2.4" stroke-dasharray="10 6"></ellipse>
+          <circle cx="288" cy="227" r="7" fill="#7DD3FC" fill-opacity="0.48"></circle>
+        </g>
+
+        <!-- Swinging Left Oar Handle & Blade -->
+        <g class="oar-left-anim">
+          <line x1="255" y1="144" x2="205" y2="127" stroke="#F6C945" stroke-width="4.5" stroke-linecap="round"></line>
+          <ellipse cx="200" cy="125" rx="12" ry="6.5" transform="rotate(18 200 125)" fill="#F9D65C"></ellipse>
+        </g>
+
+        <!-- Swinging Right Oar Handle & Blade -->
+        <g class="oar-right-anim">
+          <line x1="277" y1="162" x2="287" y2="220" stroke="#F6C945" stroke-width="4.5" stroke-linecap="round"></line>
+          <ellipse cx="288" cy="226" rx="6.5" ry="12" transform="rotate(-10 288 226)" fill="#F9D65C"></ellipse>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Dark Blue Header Navigation (Top-Left White Space so Top-Right Boatman is Unobstructed) -->
+  <header class="relative z-10 w-full max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex flex-wrap items-center justify-start gap-gutter-md">
+    <nav aria-label="Primary" class="flex flex-wrap items-center gap-gutter-md md:gap-[27px]">
+      <a href="../madiha-about-page/AboutPage.html" class="font-nav text-nav-link text-[#133C73]/85 hover:text-[#133C73] transition-colors duration-state-change">About</a>
+      <a href="../madiha-skills/Skills.html" class="font-nav text-nav-link text-[#133C73]/85 hover:text-[#133C73] transition-colors duration-state-change">Skills</a>
+      <a href="../madiha-projects/Projects.html" aria-current="page" class="font-nav text-nav-link text-white bg-[#133C73] px-gutter-md py-gutter-xs rounded-full shadow-sm">Projects</a>
+      <a href="../madiha-experience/Experience.html" class="font-nav text-nav-link text-[#133C73]/85 hover:text-[#133C73] transition-colors duration-state-change">Experience</a>
+      <a href="../madiha-hobbies/Hobbies.html" class="font-nav text-nav-link text-[#133C73]/85 hover:text-[#133C73] transition-colors duration-state-change">Hobbies</a>
+    </nav>
+  </header>
+
+  <!-- Main Content: Centered Heading + Light Description + 3-Card Moving Track + 3 Backgroundless Filter Buttons -->
+  <main class="relative z-10 w-full flex-1 flex flex-col items-center justify-center pt-6 pb-6 gap-7">
+    <!-- Centered Heading & Light Description -->
+    <section class="max-w-[680px] mx-auto px-8 py-4 rounded-3xl bg-white/80 backdrop-blur-sm text-center flex flex-col items-center gap-3 shadow-sm">
+      <h1 class="font-headline text-[42px] md:text-[52px] leading-tight text-[#0F3566]">What I Do &amp; What I Make</h1>
+      <p class="font-body text-[16px] text-[#355A8A] max-w-[540px] leading-relaxed">
+        Interactive web experiences, data-driven stories, and playful visual designs crafted with code and illustration.
+      </p>
+    </section>
+
+    <!-- Moving Project Cards Conveyor (3 Cards Visible Per Motion) -->
+    <section aria-label="Projects showcase" class="w-full max-w-[1076px] mx-auto">
+      <div class="marquee-viewport w-full overflow-hidden py-4">
+        <div id="projects-marquee-track" class="marquee-track gap-7"></div>
+      </div>
+    </section>
+
+    <!-- 3 Filter Buttons WITHOUT Background -->
+    <nav aria-label="Filter projects" class="flex items-center justify-center gap-8 md:gap-12 pt-1 pb-4">
+      <button type="button" data-filter="all" aria-pressed="true" class="filter-tab font-cal-sans text-[20px] text-[#092142] [text-shadow:0_1px_6px_rgba(255,255,255,0.95)] cursor-pointer px-1 py-1">
+        All Projects
+      </button>
+      <button type="button" data-filter="web" aria-pressed="false" class="filter-tab font-cal-sans text-[20px] text-[#092142]/85 hover:text-[#092142] [text-shadow:0_1px_6px_rgba(255,255,255,0.95)] cursor-pointer px-1 py-1">
+        Web
+      </button>
+      <button type="button" data-filter="design" aria-pressed="false" class="filter-tab font-cal-sans text-[20px] text-[#092142]/85 hover:text-[#092142] [text-shadow:0_1px_6px_rgba(255,255,255,0.95)] cursor-pointer px-1 py-1">
+        Design
+      </button>
+    </nav>
+  </main>
+
+  <!-- Project Details Popup Modal -->
+  <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#091E3A]/45 backdrop-blur-sm px-4">
+    <div class="relative w-full max-w-[480px] rounded-2xl bg-white border-2 border-[#133C73]/20 shadow-2xl p-7 text-[#0F3566] flex flex-col gap-4">
+      <button id="modal-close-btn" type="button" aria-label="Close project details" class="absolute top-4 right-4 w-8 h-8 rounded-full text-[#133C73]/70 hover:text-[#133C73] hover:bg-[#EBF4FF] flex items-center justify-center text-xl font-bold leading-none">×</button>
+      <div class="flex items-center gap-2">
+        <span id="modal-category" class="px-3 py-1 rounded-full bg-[#E6F2FF] text-[#133C73] font-cal-sans text-[13px]">Web</span>
+        <span id="modal-year" class="font-body text-[13px] text-[#4A6B96]">2026</span>
+      </div>
+      <h2 id="modal-title" class="font-headline text-[30px] leading-snug text-[#0F3566]">Project Title</h2>
+      <p id="modal-description" class="font-body text-[15px] leading-relaxed text-[#2C4E7A]">Project explanation goes here.</p>
+      <p id="modal-tools" class="font-body text-[13px] font-medium text-[#1D5CA8]">Tools: HTML, CSS, JavaScript</p>
+      <div class="pt-2 flex items-center justify-end gap-3">
+        <a id="modal-link" href="#" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#133C73] text-white font-cal-sans text-[15px] hover:bg-[#0D2B54] transition-colors">
+          <span>Open Project</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="8bccb00f93b3cb9c===../../uploads/wallpaper-desktop__aesthetic-c08542.jpg|||75363cc50ff6307b===../../images/skills_night_meadow.jpg|||95e5d707ba3322bc===../../uploads/961377851721735301-29ad3e.jpg|||edcf6941ff86e0d4===../../uploads/download-1-6f0fc2.jpg|||6d1880b858be0d4b===../../images/projects_boatman_hd.jpg|||699500e03bd2bd58===../../uploads/829577193882663111-acba22.jpg">
+    (function () {
+      const projects = [
+        {
+          id: 'meadow-portfolio',
+          title: 'Meadow Spotlight Portfolio',
+          category: 'web',
+          categoryLabel: 'Web',
+          year: '2026',
+          shortDesc: 'Cursor-driven twilight firefly mask reveal over hand-drawn meadow art.',
+          fullDesc: 'A personal portfolio landing experience featuring a real-time cursor spotlight reveal, flowing cloud animations, and custom hand-illustrated scenes.',
+          tools: 'HTML • Tailwind CSS • JavaScript',
+          link: '../madiha-about/About.html',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAPwZnYE5dzud9jzIHFfCLL2c_ROpnqACYL7qWhPy1lFL5qeTOx3mWZVG4jLFmF2iCukP-YqRw36mTQFzfpIm6rKscAlmlAnXcP4QjRLyJwHhO7OnI7T9hNjhgcPeoMMRiuLigfiy7CMCB78vfk7XW4HfSuAsA0NLsqMz3zZHU3KK1MNMJX1a4yRtmwdzXvm0ac1ceYB-9K3VjGRStK4SQMnjqNs_jFRQLQYpMvwX6_Ursrjpx7wFWp6OlY',
+          accent: '#133C73'
+        },
+        {
+          id: 'monsoon-transit',
+          title: 'Monsoon Transit Study',
+          category: 'web',
+          categoryLabel: 'Web',
+          year: '2025',
+          shortDesc: 'Mapping Mumbai rail delays against hourly rainfall intensity.',
+          fullDesc: 'Interactive data story analyzing Western and Central line suburban train delays during peak monsoon hours with Python preprocessing and web charts.',
+          tools: 'Python • Pandas • D3 / JS',
+          link: '../madiha-skills/Skills.html',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrD2fktQl3r_k9DvXiokv6BbznQbY2ME2da5AJmR90uNM66oLn-7paZMRewgJ4un432cesuy-Zg7bYvpn0qhQdi1HkDKbLcq8AGZB14AARaBLaNHCzms2rq5uRtEmhb2GcdWxGV_fOTvs1-rRwLujL2oLaFY_EthwK8BZBRXm-uXNZgiLh6eb-zfu731cuUeCTlATyJPbjs8SnHPUrGmDqJ0GkmHJ0itNEv4w5CQdBmbe3Rwq2p14U_zscvdxEJK',
+          accent: '#1B5E9E'
+        },
+        {
+          id: 'kala-ghoda-guide',
+          title: 'Kala Ghoda Walk Guide',
+          category: 'design',
+          categoryLabel: 'Design',
+          year: '2024',
+          shortDesc: 'Playful mobile wayfinding concept for weekend art festival visitors.',
+          fullDesc: 'Designed a tactile festival map, custom illustrated badges, and quick-filter route cards in Figma for first-time visitors exploring Kala Ghoda.',
+          tools: 'Figma • UI/UX • Illustration',
+          link: '../madiha-skills-design/SkillsDesign.html',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDdVHKi_Teuzj9pqASh0y0YH9yaVFBMVEann-HmNGHVWxpguDUcCq4kmvBeGKyvjogJRkUsme-3H2WSRRAtoz7sBrnIGN-3R42vOhfT2PfDDq3hj7MZ9_ZhRkNsiX2076GoehqEPpg0RUUGeXgSJRfcN3QQ377UpNY5nC1vVb2Wu_uBIjdzgCBTvdFvWFDwjrM8blpOo-8lFM_-shlRy1h6eI7IzAl8-eeUkHqCagCiEO2Wx6iRZqg97512',
+          accent: '#0E7490'
+        },
+        {
+          id: 'cafe-footfall',
+          title: 'Cafe Footfall Predictor',
+          category: 'web',
+          categoryLabel: 'Web',
+          year: '2025',
+          shortDesc: 'Weekend staffing forecast dashboard for neighborhood Bandra cafes.',
+          fullDesc: 'Built a lightweight time-series forecasting model in scikit-learn paired with a clean web dashboard so independent cafes can anticipate rush hours.',
+          tools: 'Python • Scikit-learn • HTML/CSS',
+          link: '../madiha-skills/Skills.html',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAADSfBpvJuR9Dpl2k8ExxuZCQNkdFBMI5p08nBUjbdJZW9egut3mI9t_3tfFZpr1kaie5pabEtpwxQSSOIlENgpGTGrSpWDMeM9jaMkknEUrtO5_cqSgsP_5Ez8BYOBCJMwC_Qp4jor7cUt2rOgqVYYEuz4SdYHtSztTUX11Ze21ItCB-PzXoIrl6ZUXlAW5Ns-T2QDjRPHOjAyxXjZF1KIYdODdJGWOWlYG9ZRCs0qbBPkTdN3LfN4cJA',
+          accent: '#133C73'
+        },
+        {
+          id: 'boatman-sketchbook',
+          title: 'Boatman Motion Study',
+          category: 'design',
+          categoryLabel: 'Design',
+          year: '2026',
+          shortDesc: 'Digital brushwork and interactive oar motion study crafted on iPad.',
+          fullDesc: 'An illustration and micro-motion experiment combining Adobe Fresco painterly layers with lightweight web animations for storytelling headers.',
+          tools: 'Adobe Fresco • Illustration • CSS',
+          link: '../madiha-hobbies/Hobbies.html',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCmOwP84ByeNRdtc-yJ8nT3ZTdEuNTlEM2rnQGKLmaQjTSBF1lLitoJTJ6O0ctnYbcglwvcukNKax9HG0MId5ln0n2OiS76NVmapDvR2Eces9-BmUe6KWr4U6oFmmSOEHKe2g3pnUix81NtRNTuOhgP6FztSZIa7AuDvErvfrvvj363_FD6fDj83lKnF-Qveoca8N_A-2DCcAEC1ZQHHkM6xkwEcBlFfvraydtKRtMNUMS_igtIeu_kdERfE4u8',
+          accent: '#1D5CA8'
+        },
+        {
+          id: 'botanical-type',
+          title: 'Botanical Type System',
+          category: 'design',
+          categoryLabel: 'Design',
+          year: '2025',
+          shortDesc: 'Warm handwritten display pairings with crisp modern sans-serifs.',
+          fullDesc: 'Explored expressive typographic hierarchies combining Mansalva, Cal Sans, and Poppins across responsive portfolio cards and editorial layouts.',
+          tools: 'Typography • Color Systems • Figma',
+          link: '../madiha-about-page/AboutPage.html',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDOnDbnex_tHdokxaJ2DWkuut2LHt3K20PTv734hZHrWBEdgdNmL-y1f_eFIEhnxVZsEmLdkDLGSnU7mtHRNUM6XkWVCfWscbQlqHwWfshyaYsq76ijQUf8pAeSatXIjhgVPGHuCTDrLm_8B714Ouwae1Kzjm7qWFyHdTX8Hi3-CnzHruU_yORxUJkykrXXw3Zav0oDpz7mAeBcEOQoK08I7W7g1rpHv5n0RwSk9Nm2cBzZ5zHkHn4wsod4',
+          accent: '#0F4C81'
+        }
+      ];
+
+      const track = document.getElementById('projects-marquee-track');
+      const modal = document.getElementById('project-modal');
+      const modalTitle = document.getElementById('modal-title');
+      const modalCategory = document.getElementById('modal-category');
+      const modalYear = document.getElementById('modal-year');
+      const modalDesc = document.getElementById('modal-description');
+      const modalTools = document.getElementById('modal-tools');
+      const modalLink = document.getElementById('modal-link');
+      const modalClose = document.getElementById('modal-close-btn');
+      const filterButtons = document.querySelectorAll('.filter-tab');
+
+      function openModal(project) {
+        modalTitle.textContent = project.title;
+        modalCategory.textContent = project.categoryLabel;
+        modalYear.textContent = project.year;
+        modalDesc.textContent = project.fullDesc;
+        modalTools.textContent = 'Built with: ' + project.tools;
+        modalLink.setAttribute('href', project.link);
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      modalClose.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeModal();
+      });
+
+      function createCardElement(project, isMiddleFeatured) {
+        const card = document.createElement('article');
+        card.className = 'project-card relative rounded-2xl overflow-hidden shadow-[0_14px_34px_rgba(15,53,102,0.16)] border border-[#133C73]/15 cursor-pointer bg-[#0C264A] text-white h-[270px] flex flex-col justify-between';
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', 'Open details for ' + project.title);
+
+        card.innerHTML = `
+          <img src="${project.image}" alt="${project.title}" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#081C3A]/90 via-[#0C264A]/45 to-[#081C3A]/30"></div>
+
+          <!-- Top Pill + Plus Icon (Matching Reference Layout) -->
+          <div class="relative z-10 flex items-center justify-between px-4 pt-4">
+            <span class="px-3 py-1 rounded-full bg-white/95 text-[#0F3566] font-cal-sans text-[12px] shadow-sm">${project.categoryLabel} • ${project.year}</span>
+            <span aria-hidden="true" class="w-8 h-8 rounded-full bg-white/95 text-[#0F3566] flex items-center justify-center text-lg font-bold shadow-sm">+</span>
+          </div>
+
+          <!-- Center/Bottom Title + Accent Caption Band -->
+          <div class="relative z-10 px-4 pb-4">
+            <div class="rounded-xl px-4 py-3 text-center shadow-md" style="background-color: ${isMiddleFeatured ? project.accent : 'rgba(12, 38, 74, 0.82)'};">
+              <h2 class="font-headline text-[22px] leading-tight text-white">${project.title}</h2>
+              <p class="font-body text-[12.5px] text-white/90 mt-1 line-clamp-2">${project.shortDesc}</p>
+            </div>
+          </div>
+        `;
+
+        card.addEventListener('click', () => openModal(project));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openModal(project);
+          }
+        });
+        return card;
+      }
+
+      function renderMarquee(filter) {
+        const filtered = filter === 'all'
+          ? projects
+          : projects.filter((p) => p.category === filter);
+
+        // Repeat enough items so the track seamlessly loops 3+ cards continuously
+        const baseSet = filtered.length >= 3 ? filtered : [...filtered, ...filtered];
+        const loopItems = [...baseSet, ...baseSet];
+
+        track.innerHTML = '';
+        loopItems.forEach((project, idx) => {
+          track.appendChild(createCardElement(project, idx % 3 === 1));
+        });
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          filterButtons.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.classList.toggle('text-[#133C73]', active);
+            b.classList.toggle('text-[#133C73]/65', !active);
+          });
+          renderMarquee(filter);
+        });
+      });
+
+      renderMarquee('all');
+    })();
+  </script>
+
+
+</body></html>
+
+<!-- Madiha — Experience -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madiha — Experience</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#194E34',
+        'meadow-cream': '#E4F6C5',
+        'primary': '#194E34',
+        'on-primary': '#E4F6C5',
+        'secondary': '#E4F6C5',
+        'on-secondary': '#194E34',
+        'surface': '#E4F6C5',
+        'on-surface': '#194E34',
+        'on-surface-variant': '#194E34',
+        'surface-container-low': '#E4F6C5',
+        'surface-container': '#E4F6C5',
+        'surface-container-high': '#D7E9B9',
+        'outline': '#194E34',
+        'outline-variant': '#86976C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Caesar Dressing"', 'sans-serif'],
+        'headline': ['"Mansalva"', 'sans-serif'],
+        'nav': ['"Mansalva"', 'sans-serif'],
+        'subtitle': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Cal Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['142px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '1.25', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-link': ['23px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'subtitle-lg': ['24px', { lineHeight: '1.35', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '1.55', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&amp;family=Cal+Sans&amp;family=Mansalva&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[1024px] w-full bg-[#0B1F3A] text-[#FAFDF4] relative overflow-x-hidden flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Static Shiny Stars in the Night Sky (very small, randomly placed, no live animations) -->
+  <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-[44%] z-0 overflow-hidden">
+    <svg viewBox="0 0 1280 420" preserveAspectRatio="xMidYMid slice" class="w-full h-full">
+      <defs>
+        <filter id="star-glow" x="-80%" y="-80%" width="260%" height="260%">
+          <feGaussianBlur stdDeviation="1.1" result="blur"></feGaussianBlur>
+          <feMerge>
+            <feMergeNode in="blur"></feMergeNode>
+            <feMergeNode in="SourceGraphic"></feMergeNode>
+          </feMerge>
+        </filter>
+      </defs>
+      <!-- Tiny subtle 4-point star glints -->
+      <g fill="#FFFDF4" filter="url(#star-glow)">
+        <path d="M183 71 L184 74.5 L187.5 75.5 L184 76.5 L183 80 L182 76.5 L178.5 75.5 L182 74.5 Z" opacity="0.88"></path>
+        <path d="M491 128 L491.8 130.7 L494.5 131.5 L491.8 132.3 L491 135 L490.2 132.3 L487.5 131.5 L490.2 130.7 Z" opacity="0.82"></path>
+        <path d="M967 169 L967.9 172 L971 172.9 L967.9 173.8 L967 177 L966.1 173.8 L963 172.9 L966.1 172 Z" opacity="0.85"></path>
+        <path d="M684 53 L684.8 55.5 L687.5 56.3 L684.8 57.1 L684 59.8 L683.2 57.1 L680.5 56.3 L683.2 55.5 Z" opacity="0.8"></path>
+      </g>
+      <!-- Very small randomly placed glowing pinpoint stars -->
+      <g fill="#FAFDF4" filter="url(#star-glow)">
+        <circle cx="38" cy="27" r="0.8" opacity="0.7"></circle>
+        <circle cx="64" cy="93" r="0.6" opacity="0.55"></circle>
+        <circle cx="91" cy="49" r="1.0" opacity="0.85"></circle>
+        <circle cx="117" cy="142" r="0.7" opacity="0.6"></circle>
+        <circle cx="144" cy="21" r="0.9" opacity="0.75"></circle>
+        <circle cx="159" cy="187" r="0.6" opacity="0.5"></circle>
+        <circle cx="212" cy="118" r="1.0" opacity="0.8"></circle>
+        <circle cx="247" cy="39" r="0.7" opacity="0.65"></circle>
+        <circle cx="276" cy="163" r="0.8" opacity="0.7"></circle>
+        <circle cx="308" cy="84" r="0.6" opacity="0.55"></circle>
+        <circle cx="334" cy="219" r="0.9" opacity="0.75"></circle>
+        <circle cx="359" cy="31" r="0.7" opacity="0.65"></circle>
+        <circle cx="392" cy="147" r="1.1" opacity="0.9"></circle>
+        <circle cx="418" cy="96" r="0.6" opacity="0.55"></circle>
+        <circle cx="443" cy="54" r="0.8" opacity="0.7"></circle>
+        <circle cx="469" cy="198" r="0.7" opacity="0.6"></circle>
+        <circle cx="517" cy="41" r="0.9" opacity="0.8"></circle>
+        <circle cx="539" cy="166" r="0.6" opacity="0.5"></circle>
+        <circle cx="574" cy="89" r="1.0" opacity="0.85"></circle>
+        <circle cx="598" cy="214" r="0.7" opacity="0.6"></circle>
+        <circle cx="629" cy="133" r="0.8" opacity="0.75"></circle>
+        <circle cx="653" cy="24" r="0.6" opacity="0.55"></circle>
+        <circle cx="711" cy="107" r="0.9" opacity="0.8"></circle>
+        <circle cx="738" cy="184" r="0.7" opacity="0.65"></circle>
+        <circle cx="769" cy="76" r="0.6" opacity="0.55"></circle>
+        <circle cx="803" cy="151" r="1.0" opacity="0.85"></circle>
+        <circle cx="841" cy="94" r="0.7" opacity="0.6"></circle>
+        <circle cx="868" cy="206" r="0.8" opacity="0.7"></circle>
+        <circle cx="904" cy="122" r="0.6" opacity="0.55"></circle>
+        <circle cx="932" cy="189" r="0.9" opacity="0.75"></circle>
+        <circle cx="989" cy="109" r="0.7" opacity="0.6"></circle>
+        <circle cx="1024" cy="148" r="1.0" opacity="0.85"></circle>
+        <circle cx="1057" cy="216" r="0.6" opacity="0.5"></circle>
+        <circle cx="1088" cy="134" r="0.8" opacity="0.7"></circle>
+        <circle cx="1126" cy="193" r="0.7" opacity="0.65"></circle>
+        <circle cx="1159" cy="117" r="0.9" opacity="0.8"></circle>
+        <circle cx="1194" cy="168" r="0.6" opacity="0.55"></circle>
+        <circle cx="1227" cy="141" r="1.0" opacity="0.85"></circle>
+        <circle cx="1251" cy="209" r="0.7" opacity="0.6"></circle>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Header: Matches AboutPage & Skills alignment, spacing, and font-nav text-nav-link size -->
+  <header class="relative z-30 w-full max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex flex-wrap items-center justify-end gap-gutter-md">
+    <nav aria-label="Primary" class="flex flex-wrap items-center justify-end gap-gutter-md md:gap-[27px]">
+      <a href="../madiha-about-page/AboutPage.html" class="font-nav text-nav-link text-[#FAFDF4]/90 hover:text-[#BAE6FD] transition-colors duration-state-change">About</a>
+      <a href="../madiha-skills/Skills.html" class="font-nav text-nav-link text-[#FAFDF4]/90 hover:text-[#BAE6FD] transition-colors duration-state-change">Skills</a>
+      <a href="../madiha-projects/Projects.html" class="font-nav text-nav-link text-[#FAFDF4]/90 hover:text-[#BAE6FD] transition-colors duration-state-change">Projects</a>
+      <a href="../madiha-experience/Experience.html" aria-current="page" class="font-nav text-nav-link text-[#0F2942] bg-[#BAE6FD] px-gutter-md py-gutter-xs rounded-full">Experience</a>
+      <a href="../madiha-hobbies/Hobbies.html" class="font-nav text-nav-link text-[#FAFDF4]/90 hover:text-[#BAE6FD] transition-colors duration-state-change">Hobbies</a>
+    </nav>
+  </header>
+
+  <!-- Uncropped Horizontal Village Stage aligned to the bottom edge of the page -->
+  <main class="relative z-10 mt-auto w-full flex flex-col items-center">
+    <div id="village-stage" class="relative w-full aspect-[1308/736] select-none">
+      <!-- Uncropped Horizontal Background Image -->
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDH4lAgKyIT8BDoil9Z4Sg84BQQvyJArrpcBy8cklq4cnpTr3rgpT7ZeG23Q0fcKRg5PQys2oFDOKkAikVlBVlt44oo0DpEYbtL5G4sbxyzCPWbqXI7yXIH_smL2hmUPbDy-6xH9hqN0c8V8N_lHxKVd2OzAGVWOS4dHAkIAnPqgxI_D4b4gdpfnxev0fbng4VGdTusYbAalmI1pWVrytKCD5VCBkvWhP6TZe8WMkSu73sfFY4shDlvuLur5kXy5jzIBA" alt="Night village of glowing houses nestled among green hills under a crescent moon" class="w-full h-full object-contain block pointer-events-none">
+
+      <!-- Centered Page Heading -->
+      <div class="absolute inset-x-0 top-[29%] flex flex-col items-center justify-center text-center pointer-events-none z-20 px-4">
+        <h1 class="font-headline text-[44px] md:text-[62px] leading-none text-[#E4F6C5] tracking-wide" style="text-shadow: 0 4px 24px rgba(8, 22, 34, 0.85), 0 1px 4px rgba(0, 0, 0, 0.7);">
+          Experiences
+        </h1>
+        <p class="mt-2 font-body text-[13px] md:text-[15px] text-[#FAFDF4]/85 tracking-wide" style="text-shadow: 0 2px 12px rgba(8, 22, 34, 0.9);">
+          Hover over a glowing house to explore each role
+        </p>
+      </div>
+
+      <!-- 7 Glowing House Hotspots (No live animations; static warm glow + hover card) -->
+      <div id="houses-layer" class="absolute inset-0 z-20">
+        <!-- House 1: Far-left glowing cottage -->
+        <button type="button" data-exp-index="0" aria-label="UI/UX Designer at Chief Minister&#39;s Yuva Karya Prashikshan Yojana" class="house-hotspot group absolute -translate-x-1/2 -translate-y-1/2 w-[10%] h-[13%] rounded-full cursor-pointer focus:outline-none" style="left: 13.5%; top: 72%;">
+          <span class="house-glow block w-full h-full rounded-full transition-all duration-150"></span>
+        </button>
+
+        <!-- House 2: Two-story stilt house -->
+        <button type="button" data-exp-index="1" aria-label="President at DataNexus Club" class="house-hotspot group absolute -translate-x-1/2 -translate-y-1/2 w-[9%] h-[14%] rounded-full cursor-pointer focus:outline-none" style="left: 23.5%; top: 68.5%;">
+          <span class="house-glow block w-full h-full rounded-full transition-all duration-150"></span>
+        </button>
+
+        <!-- House 3: Red-roofed house -->
+        <button type="button" data-exp-index="2" aria-label="Design Team Lead at Debate and Dialogue Club" class="house-hotspot group absolute -translate-x-1/2 -translate-y-1/2 w-[10%] h-[13%] rounded-full cursor-pointer focus:outline-none" style="left: 33.5%; top: 68%;">
+          <span class="house-glow block w-full h-full rounded-full transition-all duration-150"></span>
+        </button>
+
+        <!-- House 4: Hillside cottage above trees -->
+        <button type="button" data-exp-index="3" aria-label="Publication Member at Leo Club of Kalsekar Technical Campus" class="house-hotspot group absolute -translate-x-1/2 -translate-y-1/2 w-[6%] h-[8%] rounded-full cursor-pointer focus:outline-none" style="left: 41.2%; top: 47.2%;">
+          <span class="house-glow block w-full h-full rounded-full transition-all duration-150"></span>
+        </button>
+
+        <!-- House 5: Small riverside hut -->
+        <button type="button" data-exp-index="4" aria-label="Design Team Member at Debate and Dialogue Club" class="house-hotspot group absolute -translate-x-1/2 -translate-y-1/2 w-[6.5%] h-[8%] rounded-full cursor-pointer focus:outline-none" style="left: 48.5%; top: 75.5%;">
+          <span class="house-glow block w-full h-full rounded-full transition-all duration-150"></span>
+        </button>
+
+        <!-- House 6: Mid-right two-story house -->
+        <button type="button" data-exp-index="5" aria-label="Volunteer at DLLE &amp; NSS" class="house-hotspot group absolute -translate-x-1/2 -translate-y-1/2 w-[9%] h-[11%] rounded-full cursor-pointer focus:outline-none" style="left: 60%; top: 62.5%;">
+          <span class="house-glow block w-full h-full rounded-full transition-all duration-150"></span>
+        </button>
+
+        <!-- House 7: Bottom-right lakeside shack -->
+        <button type="button" data-exp-index="6" aria-label="Design Volunteer &amp; Member at Bonhomie 2025 &amp; CodeChef AIKTC" class="house-hotspot group absolute -translate-x-1/2 -translate-y-1/2 w-[10%] h-[11%] rounded-full cursor-pointer focus:outline-none" style="left: 81.5%; top: 79.5%;">
+          <span class="house-glow block w-full h-full rounded-full transition-all duration-150"></span>
+        </button>
+      </div>
+
+      <!-- Hover Experience Card (Lime #E4F6C5, Reference Editorial Layout) -->
+      <div id="exp-card-overlay" aria-live="polite" class="hidden pointer-events-none fixed inset-0 z-40 items-center justify-center p-4">
+        <article class="w-[330px] sm:w-[350px] h-[460px] bg-[#E4F6C5] text-[#11421F] rounded-[26px] shadow-[0_24px_60px_rgba(0,0,0,0.55)] overflow-hidden flex flex-col justify-between border border-[#11421F]/15">
+          <!-- Top Lime Editorial Content Area -->
+          <div class="px-6 pt-10 pb-3 flex-1 flex flex-col justify-end">
+            <div class="flex items-start justify-between gap-4">
+              <!-- Left Column: Post FIRST, then required info -->
+              <div class="w-[60%] flex flex-col">
+                <h2 id="card-role" class="font-headline text-[22px] leading-[1.15] text-[#11421F] font-semibold"></h2>
+                <p id="card-info" class="mt-2.5 font-body text-[11px] leading-[1.48] text-[#11421F]/85"></p>
+                <span class="mt-2.5 inline-block w-3 h-[1.5px] bg-[#11421F]/60"></span>
+              </div>
+              <!-- Right Column: Two subtle dashes + Organization & Timeline -->
+              <div class="w-[38%] flex flex-col items-end text-right pt-0.5">
+                <div class="flex items-center gap-1 mb-3">
+                  <span class="w-2.5 h-[2px] bg-[#11421F]/70 inline-block"></span>
+                  <span class="w-2.5 h-[2px] bg-[#11421F]/70 inline-block"></span>
+                </div>
+                <p id="card-org" class="font-body text-[10px] font-semibold leading-[1.35] text-[#11421F]/85"></p>
+                <p id="card-timeline" class="mt-1 font-label text-[10px] leading-[1.3] text-[#11421F]/65"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Photo with Organic Torn-Paper Edge in #E4F6C5 -->
+          <div class="relative w-full h-[195px] shrink-0 overflow-hidden">
+            <svg viewBox="0 0 360 28" preserveAspectRatio="none" class="absolute top-0 left-0 w-full h-7 z-10 pointer-events-none">
+              <path d="M0,0 L360,0 L360,12 Q335,22 308,14 Q282,6 254,17 Q226,26 196,13 Q166,2 136,15 Q106,25 76,12 Q46,3 18,16 L0,11 Z" fill="#E4F6C5"></path>
+            </svg>
+            <img id="card-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrDF37F_sNSkjMmv5VP8S1IYm0OJeH5hD6fZguMhd2cqyuf4lRN-ilicAfT1G0oysqr-Xzydjr0pCWHwKj_pP-O9DHSHihEG_mmGmSBN9L5Fx0iwZQo-X5svKy4s4ZtHcYA1hdG2HwgZF0kTJJBzcxbl9KG23mCFUcCxSTk0f3Ve7wzjYTWNo7eDvZNeuLsJZHrZOH5KwScQoD7b_t2O9euqdGw_N4K84fSwgpIwxnO2Jm61pAeRZdYonydTrlIv0w" alt="Experience visual" class="w-full h-full object-cover">
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <style>
+    .house-glow {
+      background: radial-gradient(circle, rgba(255, 224, 130, 0.58) 0%, rgba(255, 196, 80, 0.28) 42%, rgba(255, 196, 80, 0) 72%);
+      filter: blur(8px);
+    }
+    .house-hotspot:hover .house-glow,
+    .house-hotspot:focus-visible .house-glow {
+      background: radial-gradient(circle, rgba(255, 238, 175, 0.9) 0%, rgba(255, 205, 95, 0.52) 48%, rgba(255, 196, 80, 0) 76%);
+      filter: blur(10px);
+      transform: scale(1.18);
+    }
+  </style>
+
+  <script data-stitch-original-script="3f7ed7882610d502===../../images/madiha_meadow_reveal.jpg|||75363cc50ff6307b===../../images/skills_night_meadow.jpg|||a96387baa365f89a===../../images/about_footer_meadow.png|||699500e03bd2bd58===../../uploads/829577193882663111-acba22.jpg|||5c90cc00699a3d54===../../uploads/535083999498197984-5b10fa.jpg|||6d1880b858be0d4b===../../images/projects_boatman_hd.jpg|||8da913ce381248b1===../../uploads/download-f1c520.jpg">
+    const experiences = [
+      {
+        role: "UI/UX Designer",
+        info: "Virtual government internship linked with our college incubation center; currently working on a production-level project.",
+        org: "Chief Minister's Yuva Karya Prashikshan Yojana",
+        timeline: "July 2026 — Present",
+        photo: "https://lh3.googleusercontent.com/aida/ALJJyrDF37F_sNSkjMmv5VP8S1IYm0OJeH5hD6fZguMhd2cqyuf4lRN-ilicAfT1G0oysqr-Xzydjr0pCWHwKj_pP-O9DHSHihEG_mmGmSBN9L5Fx0iwZQo-X5svKy4s4ZtHcYA1hdG2HwgZF0kTJJBzcxbl9KG23mCFUcCxSTk0f3Ve7wzjYTWNo7eDvZNeuLsJZHrZOH5KwScQoD7b_t2O9euqdGw_N4K84fSwgpIwxnO2Jm61pAeRZdYonydTrlIv0w"
+      },
+      {
+        role: "President",
+        info: "Led the Data Nexus Club by coordinating teams, organizing technical events, and promoting innovation and collaboration among students.",
+        org: "DataNexus Club",
+        timeline: "2026 — 2027",
+        photo: "https://lh3.googleusercontent.com/aida/ALJJyrD2fktQl3r_k9DvXiokv6BbznQbY2ME2da5AJmR90uNM66oLn-7paZMRewgJ4un432cesuy-Zg7bYvpn0qhQdi1HkDKbLcq8AGZB14AARaBLaNHCzms2rq5uRtEmhb2GcdWxGV_fOTvs1-rRwLujL2oLaFY_EthwK8BZBRXm-uXNZgiLh6eb-zfu731cuUeCTlATyJPbjs8SnHPUrGmDqJ0GkmHJ0itNEv4w5CQdBmbe3Rwq2p14U_zscvdxEJK"
+      },
+      {
+        role: "Design Team Lead",
+        info: "Leading a multi-member design team for this year's tenure; planned and executed Interview Competition, with events lined up for the rest of the term.",
+        org: "Debate and Dialogue Club",
+        timeline: "2026 — 2027",
+        photo: "https://lh3.googleusercontent.com/aida/ALJJyrBNW1V2BNlBt3MWKpjoOahA6sik8pxqpETO6hDmNzcj3GE46Z0n6AVJswJ_TIoIIkxgkIjnyVOLP_TpMgsLKaAo9gCmSEP-YKN2rEelzwTmLWgq1VZxf2QTbHjqWGnedVb6PZxkyFqKo0pP-EK1CgaYCSq1zGp96osI_VpQk4sGggt1QG-MZ41f-u4CqtJBFytU4TBB_Px5kjS-cBkiASu_EBS6Q6kqeJJSVKN2ZSTmjkkmrYaEFP2ib7vqXksw"
+      },
+      {
+        role: "Publication Member",
+        info: "Coordinating with fellow members on club publications and event documentation.",
+        org: "Leo Club of Kalsekar Technical Campus",
+        timeline: "2026 — 2027",
+        photo: "https://lh3.googleusercontent.com/aida/ALJJyrDOnDbnex_tHdokxaJ2DWkuut2LHt3K20PTv734hZHrWBEdgdNmL-y1f_eFIEhnxVZsEmLdkDLGSnU7mtHRNUM6XkWVCfWscbQlqHwWfshyaYsq76ijQUf8pAeSatXIjhgVPGHuCTDrLm_8B714Ouwae1Kzjm7qWFyHdTX8Hi3-CnzHruU_yORxUJkykrXXw3Zav0oDpz7mAeBcEOQoK08I7W7g1rpHv5n0RwSk9Nm2cBzZ5zHkHn4wsod4"
+      },
+      {
+        role: "Design Team Member",
+        info: "Built the foundational team-based design experience that led to stepping into the Design Team Lead role the following year.",
+        org: "Debate and Dialogue Club",
+        timeline: "2025 — 2026",
+        photo: "https://lh3.googleusercontent.com/aida/ALJJyrApiOIBN4KeHb0OtRVww3Vdy-Tndh2ur0WTfoWnGZa2y6a_F1vbLADo_otLm5BKndcXwI7xAma1x350f7a1Vx-Rswg8ATBvfDvWQKXvVrVDhDR12UaksXKhyckNWYLHtVy72xvS5SRsEL7F1LFhg40E-uYEeMkzFx53ob6oTBPTeaQPGcMJLBwulimftBwEkQe7MB0HoBO3W6eMkm47CgpWg6XEaduESzYrXdX-aRWVLyl82AO4ymsz5Qvm"
+      },
+      {
+        role: "Volunteer",
+        info: "Participated in organized campus outreach and social initiatives, working alongside student coordinators and faculty.",
+        org: "DLLE & NSS",
+        timeline: "2025 — 2026",
+        photo: "https://lh3.googleusercontent.com/aida/ALJJyrCmOwP84ByeNRdtc-yJ8nT3ZTdEuNTlEM2rnQGKLmaQjTSBF1lLitoJTJ6O0ctnYbcglwvcukNKax9HG0MId5ln0n2OiS76NVmapDvR2Eces9-BmUe6KWr4U6oFmmSOEHKe2g3pnUix81NtRNTuOhgP6FztSZIa7AuDvErvfrvvj363_FD6fDj83lKnF-Qveoca8N_A-2DCcAEC1ZQHHkM6xkwEcBlFfvraydtKRtMNUMS_igtIeu_kdERfE4u8"
+      },
+      {
+        role: "Design Volunteer & Member",
+        info: "Contributed as part of a larger student volunteer team for the annual college fest; engaged with the campus coding community.",
+        org: "Bonhomie 2025 & CodeChef AIKTC",
+        timeline: "2024",
+        photo: "https://lh3.googleusercontent.com/aida/ALJJyrA8lgzoZs1IeblWjLgAMBH7DrIYFMu5uZLT2Mx1Wxi18RhXedUO5oz7lGnSKZV1RngyXpxRPrCK5vO1C3rxGKOO3CTWP259sd2XFxRBKx-Wx9R4sZ0bNoU82ukFusPkP-44VxoptIPLY-3LRY0n7Y0g_1W4hqIiJT3hfzkjc0LBgJ5ze5tm21hbqnVE-iX-C92mSq02ChUj0XObzSmqke0vxaLPgYZYnP65jSF1N3bqJ-vjiLcNsUNdJpDd"
+      }
+    ];
+
+    const overlay = document.getElementById("exp-card-overlay");
+    const roleEl = document.getElementById("card-role");
+    const infoEl = document.getElementById("card-info");
+    const orgEl = document.getElementById("card-org");
+    const timelineEl = document.getElementById("card-timeline");
+    const photoEl = document.getElementById("card-photo");
+
+    function showCard(idx) {
+      const item = experiences[idx];
+      if (!item) return;
+      roleEl.textContent = item.role;
+      infoEl.textContent = item.info;
+      orgEl.textContent = item.org;
+      timelineEl.textContent = item.timeline;
+      photoEl.src = item.photo;
+      overlay.classList.remove("hidden");
+      overlay.classList.add("flex");
+    }
+
+    function hideCard() {
+      overlay.classList.add("hidden");
+      overlay.classList.remove("flex");
+    }
+
+    document.querySelectorAll(".house-hotspot").forEach((btn) => {
+      const idx = Number(btn.getAttribute("data-exp-index"));
+      btn.addEventListener("mouseenter", () => showCard(idx));
+      btn.addEventListener("mouseleave", hideCard);
+      btn.addEventListener("focus", () => showCard(idx));
+      btn.addEventListener("blur", hideCard);
+    });
+  </script>
+
+
+</body></html>
+
+<!-- Madiha — Hobbies -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madiha — Hobbies</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#194E34',
+        'meadow-cream': '#E4F6C5',
+        'primary': '#194E34',
+        'on-primary': '#E4F6C5',
+        'secondary': '#E4F6C5',
+        'on-secondary': '#194E34',
+        'surface': '#E4F6C5',
+        'on-surface': '#194E34',
+        'on-surface-variant': '#194E34',
+        'surface-container-low': '#E4F6C5',
+        'surface-container': '#E4F6C5',
+        'surface-container-high': '#D7E9B9',
+        'outline': '#194E34',
+        'outline-variant': '#86976C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Caesar Dressing"', 'sans-serif'],
+        'headline': ['"Mansalva"', 'sans-serif'],
+        'nav': ['"Mansalva"', 'sans-serif'],
+        'subtitle': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Cal Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['142px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '1.25', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-link': ['23px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'subtitle-lg': ['24px', { lineHeight: '1.35', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '1.55', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&amp;family=Cal+Sans&amp;family=Mansalva&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[1024px] w-full text-meadow-cream relative overflow-hidden flex flex-col" style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrD1T5By4YqD4I6j4Mnm67NXY4ET7cb3D89iwsrtDCflprC_OqaoOwr0ZFB2z9jVLCJLKoHcId1g2aeasQuf6nyMVLAbpQKTBQgg8BJvIktwSuauFw7QNSB2r-k5q1UBAYQ0c4PYXITDMFlx0yMX_bmRs-gT472oNwBxS6ZdRue_ySum03X-hDovifOxrUS0-jO6aQJudVU9b0m_3UmklcUGzUisJPdZHU9McJ65wRrGd2ug6q34qm9qTwxR&#39;); background-size: cover; background-position: center; background-repeat: no-repeat;" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <!-- Subtle dark vignette for crisp header & centered heading contrast -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 bg-[#0B2312]/25 z-0"></div>
+
+  <!-- Header: Matches AboutPage & Skills alignment, spacing, and font-nav text-nav-link size; no MADIHA text -->
+  <header class="relative z-30 w-full max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex flex-wrap items-center justify-end gap-gutter-md">
+    <nav aria-label="Primary" class="flex flex-wrap items-center justify-end gap-gutter-md md:gap-[27px]">
+      <a href="../madiha-about-page/AboutPage.html" class="font-nav text-nav-link text-meadow-cream/90 hover:text-meadow-cream transition-colors duration-state-change">About</a>
+      <a href="../madiha-skills/Skills.html" class="font-nav text-nav-link text-meadow-cream/90 hover:text-meadow-cream transition-colors duration-state-change">Skills</a>
+      <a href="../madiha-projects/Projects.html" class="font-nav text-nav-link text-meadow-cream/90 hover:text-meadow-cream transition-colors duration-state-change">Projects</a>
+      <a href="../madiha-experience/Experience.html" class="font-nav text-nav-link text-meadow-cream/90 hover:text-meadow-cream transition-colors duration-state-change">Experience</a>
+      <a href="../madiha-hobbies/Hobbies.html" aria-current="page" class="font-nav text-nav-link text-forest-green bg-meadow-cream px-gutter-md py-gutter-xs rounded-full">Hobbies</a>
+    </nav>
+  </header>
+
+  <!-- Centered "Hobbies" Heading + Interactive Golf Course Stage -->
+  <main class="relative z-10 flex-1 w-full flex items-center justify-center">
+    <!-- Centered Hobbies Title -->
+    <h1 id="hobbies-title" class="font-headline text-[54px] md:text-[72px] leading-none text-meadow-cream tracking-wide select-none transition-opacity duration-300" style="text-shadow: 0 4px 24px rgba(8, 26, 14, 0.72), 0 1px 4px rgba(0, 0, 0, 0.55);">
+      Hobbies
+    </h1>
+
+    <!-- Golf Ball (zig-zags left -> right -> left-most -> right -> goal hole) -->
+    <div id="golf-ball" aria-hidden="true" class="pointer-events-none fixed z-20 -translate-x-1/2 -translate-y-1/2 w-5 h-5 rounded-full" style="left: 72%; top: 42%; background: radial-gradient(circle at 35% 30%, #FFFFFF 0%, #F1F5F0 55%, #C7D1C5 100%); box-shadow: 0 6px 12px rgba(8, 24, 12, 0.55), inset -2px -2px 4px rgba(0, 0, 0, 0.14); transition: left 780ms cubic-bezier(0.25, 0.46, 0.45, 0.94), top 780ms cubic-bezier(0.12, 0.88, 0.32, 1), transform 350ms ease;"></div>
+
+    <!-- Glass-Finish Hobby Card (hidden until OPEN is clicked; only hobby name + image slot) -->
+    <div id="hobby-card-wrap" class="hidden fixed inset-0 z-20 pointer-events-none items-center justify-center p-4">
+      <article id="hobby-card" class="pointer-events-auto w-[320px] sm:w-[360px] rounded-[28px] p-6 flex flex-col items-center gap-5 text-center" style="background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid rgba(255, 255, 255, 0.45); box-shadow: 0 24px 60px rgba(8, 24, 12, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.4);">
+        <div class="w-full h-52 rounded-[20px] overflow-hidden border border-white/35 bg-white/15 flex items-center justify-center">
+          <img id="hobby-image" src="https://lh3.googleusercontent.com/aida/ALJJyrDF37F_sNSkjMmv5VP8S1IYm0OJeH5hD6fZguMhd2cqyuf4lRN-ilicAfT1G0oysqr-Xzydjr0pCWHwKj_pP-O9DHSHihEG_mmGmSBN9L5Fx0iwZQo-X5svKy4s4ZtHcYA1hdG2HwgZF0kTJJBzcxbl9KG23mCFUcCxSTk0f3Ve7wzjYTWNo7eDvZNeuLsJZHrZOH5KwScQoD7b_t2O9euqdGw_N4K84fSwgpIwxnO2Jm61pAeRZdYonydTrlIv0w" alt class="w-full h-full object-cover">
+        </div>
+        <h2 id="hobby-name" class="font-headline text-[32px] md:text-[36px] leading-tight text-white drop-shadow-[0_2px_10px_rgba(8,26,14,0.65)]"></h2>
+      </article>
+    </div>
+  </main>
+
+  <!-- Bottom-Right OPEN / NEXT / CLOSE Button -->
+  <div class="fixed bottom-8 right-8 z-30">
+    <button id="hobby-action-btn" type="button" class="font-nav text-[15px] tracking-widest uppercase px-8 py-3 rounded-full text-white cursor-pointer transition-all duration-200 hover:scale-105 active:scale-95" style="background: rgba(255, 255, 255, 0.22); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255, 255, 255, 0.5); box-shadow: 0 12px 32px rgba(8, 24, 12, 0.35);">
+      OPEN
+    </button>
+  </div>
+
+  <script data-stitch-original-script="3f7ed7882610d502===../../images/madiha_meadow_reveal.jpg|||699500e03bd2bd58===../../uploads/829577193882663111-acba22.jpg|||5c90cc00699a3d54===../../uploads/535083999498197984-5b10fa.jpg|||8da913ce381248b1===../../uploads/download-f1c520.jpg|||75363cc50ff6307b===../../images/skills_night_meadow.jpg">
+    const hobbies = [
+      { name: "Painting", img: "https://lh3.googleusercontent.com/aida/ALJJyrDF37F_sNSkjMmv5VP8S1IYm0OJeH5hD6fZguMhd2cqyuf4lRN-ilicAfT1G0oysqr-Xzydjr0pCWHwKj_pP-O9DHSHihEG_mmGmSBN9L5Fx0iwZQo-X5svKy4s4ZtHcYA1hdG2HwgZF0kTJJBzcxbl9KG23mCFUcCxSTk0f3Ve7wzjYTWNo7eDvZNeuLsJZHrZOH5KwScQoD7b_t2O9euqdGw_N4K84fSwgpIwxnO2Jm61pAeRZdYonydTrlIv0w", x: "26%", y: "38%" },
+      { name: "Crafting", img: "https://lh3.googleusercontent.com/aida/ALJJyrDOnDbnex_tHdokxaJ2DWkuut2LHt3K20PTv734hZHrWBEdgdNmL-y1f_eFIEhnxVZsEmLdkDLGSnU7mtHRNUM6XkWVCfWscbQlqHwWfshyaYsq76ijQUf8pAeSatXIjhgVPGHuCTDrLm_8B714Ouwae1Kzjm7qWFyHdTX8Hi3-CnzHruU_yORxUJkykrXXw3Zav0oDpz7mAeBcEOQoK08I7W7g1rpHv5n0RwSk9Nm2cBzZ5zHkHn4wsod4", x: "78%", y: "52%" },
+      { name: "Clay Modeling", img: "https://lh3.googleusercontent.com/aida/ALJJyrApiOIBN4KeHb0OtRVww3Vdy-Tndh2ur0WTfoWnGZa2y6a_F1vbLADo_otLm5BKndcXwI7xAma1x350f7a1Vx-Rswg8ATBvfDvWQKXvVrVDhDR12UaksXKhyckNWYLHtVy72xvS5SRsEL7F1LFhg40E-uYEeMkzFx53ob6oTBPTeaQPGcMJLBwulimftBwEkQe7MB0HoBO3W6eMkm47CgpWg6XEaduESzYrXdX-aRWVLyl82AO4ymsz5Qvm", x: "11%", y: "62%" },
+      { name: "Sewing", img: "https://lh3.googleusercontent.com/aida/ALJJyrA8lgzoZs1IeblWjLgAMBH7DrIYFMu5uZLT2Mx1Wxi18RhXedUO5oz7lGnSKZV1RngyXpxRPrCK5vO1C3rxGKOO3CTWP259sd2XFxRBKx-Wx9R4sZ0bNoU82ukFusPkP-44VxoptIPLY-3LRY0n7Y0g_1W4hqIiJT3hfzkjc0LBgJ5ze5tm21hbqnVE-iX-C92mSq02ChUj0XObzSmqke0vxaLPgYZYnP65jSF1N3bqJ-vjiLcNsUNdJpDd", x: "66%", y: "74%" },
+      { name: "Reading Urdu Novels", img: "https://lh3.googleusercontent.com/aida/ALJJyrD2fktQl3r_k9DvXiokv6BbznQbY2ME2da5AJmR90uNM66oLn-7paZMRewgJ4un432cesuy-Zg7bYvpn0qhQdi1HkDKbLcq8AGZB14AARaBLaNHCzms2rq5uRtEmhb2GcdWxGV_fOTvs1-rRwLujL2oLaFY_EthwK8BZBRXm-uXNZgiLh6eb-zfu731cuUeCTlATyJPbjs8SnHPUrGmDqJ0GkmHJ0itNEv4w5CQdBmbe3Rwq2p14U_zscvdxEJK", x: "21.8%", y: "87.2%" }
+    ];
+
+    const startPos = { x: "72%", y: "42%" };
+    let currentIndex = -1;
+
+    const btn = document.getElementById("hobby-action-btn");
+    const ball = document.getElementById("golf-ball");
+    const cardWrap = document.getElementById("hobby-card-wrap");
+    const hobbyName = document.getElementById("hobby-name");
+    const hobbyImage = document.getElementById("hobby-image");
+    const titleEl = document.getElementById("hobbies-title");
+
+    function pulseBall() {
+      ball.style.transform = "translate(-50%, -50%) scale(1.45)";
+      setTimeout(() => {
+        ball.style.transform = "translate(-50%, -50%) scale(1)";
+      }, 260);
+    }
+
+    btn.addEventListener("click", () => {
+      if (currentIndex < hobbies.length - 1) {
+        currentIndex += 1;
+        const item = hobbies[currentIndex];
+        hobbyName.textContent = item.name;
+        hobbyImage.src = item.img;
+        hobbyImage.alt = item.name;
+
+        cardWrap.classList.remove("hidden");
+        cardWrap.classList.add("flex");
+        titleEl.classList.add("opacity-25");
+
+        ball.style.left = item.x;
+        ball.style.top = item.y;
+        pulseBall();
+
+        btn.textContent = currentIndex === hobbies.length - 1 ? "CLOSE" : "NEXT";
+      } else {
+        currentIndex = -1;
+        cardWrap.classList.add("hidden");
+        cardWrap.classList.remove("flex");
+        titleEl.classList.remove("opacity-25");
+
+        ball.style.left = startPos.x;
+        ball.style.top = startPos.y;
+        pulseBall();
+
+        btn.textContent = "OPEN";
+      }
+    });
+  </script>
+
+
+</body></html>

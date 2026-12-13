@@ -1,0 +1,268 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madiha — About</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="27b88db68b0f1755===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#194E34',
+        'meadow-cream': '#E4F6C5',
+        'primary': '#194E34',
+        'on-primary': '#E4F6C5',
+        'secondary': '#E4F6C5',
+        'on-secondary': '#194E34',
+        'surface': '#E4F6C5',
+        'on-surface': '#194E34',
+        'on-surface-variant': '#194E34',
+        'surface-container-low': '#E4F6C5',
+        'surface-container': '#E4F6C5',
+        'surface-container-high': '#D7E9B9',
+        'outline': '#194E34',
+        'outline-variant': '#86976C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Caesar Dressing"', 'sans-serif'],
+        'headline': ['"Mansalva"', 'sans-serif'],
+        'nav': ['"Mansalva"', 'sans-serif'],
+        'subtitle': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Cal Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['142px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '1.15', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '1.25', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-link': ['23px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'subtitle-lg': ['24px', { lineHeight: '1.35', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '1.55', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&amp;family=Cal+Sans&amp;family=Englebert&amp;family=Mansalva&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes cloudFlow {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    @keyframes cloudFlowSlow {
+      0% { transform: translate3d(-50%, 0, 0); }
+      100% { transform: translate3d(0, 0, 0); }
+    }
+    .cloud-track {
+      animation: cloudFlow 46s linear infinite;
+      will-change: transform;
+    }
+    .cloud-track-slow {
+      animation: cloudFlowSlow 68s linear infinite;
+      will-change: transform;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cloud-track, .cloud-track-slow {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-meadow-cream text-forest-green min-h-screen flex flex-col overflow-x-hidden">
+  <header class="w-full max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-md flex flex-wrap items-center justify-end gap-gutter-md">
+    <nav aria-label="Primary" class="flex flex-wrap items-center justify-end gap-gutter-md md:gap-[27px]">
+      <a href="../madiha-about-page/AboutPage.html" aria-current="page" class="font-nav text-nav-link text-meadow-cream bg-forest-green px-gutter-md py-gutter-xs rounded-full">About</a>
+      <a href="../madiha-skills/Skills.html" class="font-nav text-nav-link text-forest-green/80 hover:text-forest-green transition-colors duration-state-change">Skills</a>
+      <a href="../madiha-projects/Projects.html" class="font-nav text-nav-link text-forest-green/80 hover:text-forest-green transition-colors duration-state-change">Projects</a>
+      <a href="../madiha-experience/Experience.html" class="font-nav text-nav-link text-forest-green/80 hover:text-forest-green transition-colors duration-state-change">Experience</a>
+      <a href="../madiha-hobbies/Hobbies.html" class="font-nav text-nav-link text-forest-green/80 hover:text-forest-green transition-colors duration-state-change">Hobbies</a>
+    </nav>
+  </header>
+
+  <main class="w-full flex-1 max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-md pb-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+    <!-- Left Column: Expanded Portrait + Tight Circular Skill Pills (No ellipse) -->
+    <section aria-label="Madiha portrait and skills" class="lg:col-span-6 flex items-start justify-center lg:justify-start lg:mt-16">
+      <!-- Desktop Tight Circular Orbit -->
+      <div class="relative w-full max-w-[470px] min-h-[540px] hidden md:flex items-center justify-center">
+        <!-- Center Visual Image -->
+        <div class="w-56 h-72 flex items-center justify-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8lgzoZs1IeblWjLgAMBH7DrIYFMu5uZLT2Mx1Wxi18RhXedUO5oz7lGnSKZV1RngyXpxRPrCK5vO1C3rxGKOO3CTWP259sd2XFxRBKx-Wx9R4sZ0bNoU82ukFusPkP-44VxoptIPLY-3LRY0n7Y0g_1W4hqIiJT3hfzkjc0LBgJ5ze5tm21hbqnVE-iX-C92mSq02ChUj0XObzSmqke0vxaLPgYZYnP65jSF1N3bqJ-vjiLcNsUNdJpDd" alt="Pixel-art illustration of Madiha" class="w-full h-full object-contain mix-blend-multiply" data-stitch-original-src="8da913ce381248b1===../../uploads/download-f1c520.jpg">
+        </div>
+
+        <!-- Closer Ring of Skill Buttons (Green & Warm Yellow, Poppins font) -->
+        <button type="button" class="absolute top-12 left-1/2 -translate-x-1/2 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Figma</button>
+        <button type="button" class="absolute top-24 right-4 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">UI / UX Design</button>
+        <button type="button" class="absolute top-48 right-0 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Python</button>
+        <button type="button" class="absolute bottom-44 right-0 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Pandas &amp; NumPy</button>
+        <button type="button" class="absolute bottom-24 right-6 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Scikit-learn</button>
+        <button type="button" class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">SQL</button>
+        <button type="button" class="absolute bottom-24 left-2 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">HTML / CSS / JS</button>
+        <button type="button" class="absolute bottom-44 left-0 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Illustration</button>
+        <button type="button" class="absolute top-48 left-0 z-20 px-4 py-1.5 rounded-full bg-forest-green text-meadow-cream font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Typography</button>
+        <button type="button" class="absolute top-24 left-4 z-20 px-4 py-1.5 rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg transition-transform duration-state-change hover:scale-[1.05]">Prototyping</button>
+      </div>
+
+      <!-- Mobile Layout: Center Visual + Wrapped Skill Buttons -->
+      <div class="w-full flex flex-col items-center gap-gutter-lg md:hidden">
+        <div class="w-48 h-60 flex items-center justify-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8lgzoZs1IeblWjLgAMBH7DrIYFMu5uZLT2Mx1Wxi18RhXedUO5oz7lGnSKZV1RngyXpxRPrCK5vO1C3rxGKOO3CTWP259sd2XFxRBKx-Wx9R4sZ0bNoU82ukFusPkP-44VxoptIPLY-3LRY0n7Y0g_1W4hqIiJT3hfzkjc0LBgJ5ze5tm21hbqnVE-iX-C92mSq02ChUj0XObzSmqke0vxaLPgYZYnP65jSF1N3bqJ-vjiLcNsUNdJpDd" alt="Pixel-art illustration of Madiha" class="w-full h-full object-contain mix-blend-multiply" data-stitch-original-src="8da913ce381248b1===../../uploads/download-f1c520.jpg">
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Figma</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">UI / UX Design</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Illustration</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">Typography</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Prototyping</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">Python</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Pandas &amp; NumPy</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">SQL</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Scikit-learn</button>
+          <button type="button" class="px-gutter-md py-gutter-sm rounded-full bg-[#F4E67C] text-forest-green border border-forest-green/20 font-body text-label-lg">HTML / CSS / JS</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: About Me Bio, Education (3 Files), and Languages (3 Buttons) -->
+    <section aria-label="About Me, Education, and Languages" class="relative z-10 lg:col-span-6 flex flex-col gap-gutter-lg">
+      <!-- About Me Heading + Englebert Paragraph -->
+      <div class="flex flex-col gap-gutter-sm">
+        <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-forest-green leading-tight">About Me</h1>
+        <p class="font-[&#39;Englebert&#39;,cursive] text-[19px] md:text-[21px] leading-relaxed text-forest-green max-w-prose">
+          Hi, I’m Madiha — a creative designer and data science student based in Mumbai. I love pairing soft, illustrated worlds with clear data storytelling, crafting interfaces and visual systems that feel both thoughtful and expressive.
+        </p>
+      </div>
+
+      <!-- Education: 3 Folder Files -->
+      <div class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-forest-green">Education</h2>
+        <div class="flex flex-col gap-gutter-md">
+          <article class="flex items-center gap-gutter-md">
+            <svg aria-hidden="true" viewBox="0 0 48 40" class="w-12 h-10 shrink-0">
+              <path d="M4 6C4 3.79 5.79 2 8 2H18.5L22.5 7H40C42.21 7 44 8.79 44 11V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V6Z" fill="#E5D55B"></path>
+              <path d="M4 13H44V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V13Z" fill="#194E34"></path>
+            </svg>
+            <div class="flex flex-col">
+              <h3 class="font-body text-[15px] font-semibold text-forest-green">B.Sc. in Data Science &amp; Applications</h3>
+              <p class="font-body text-label-sm italic text-forest-green/80">Mumbai • 2023 — 2026</p>
+            </div>
+          </article>
+
+          <article class="flex items-center gap-gutter-md">
+            <svg aria-hidden="true" viewBox="0 0 48 40" class="w-12 h-10 shrink-0">
+              <path d="M4 6C4 3.79 5.79 2 8 2H18.5L22.5 7H40C42.21 7 44 8.79 44 11V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V6Z" fill="#E5D55B"></path>
+              <path d="M4 13H44V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V13Z" fill="#194E34"></path>
+            </svg>
+            <div class="flex flex-col">
+              <h3 class="font-body text-[15px] font-semibold text-forest-green">Visual Design &amp; Figma Practice</h3>
+              <p class="font-body text-label-sm italic text-forest-green/80">Independent Study • 2022 — Present</p>
+            </div>
+          </article>
+
+          <article class="flex items-center gap-gutter-md">
+            <svg aria-hidden="true" viewBox="0 0 48 40" class="w-12 h-10 shrink-0">
+              <path d="M4 6C4 3.79 5.79 2 8 2H18.5L22.5 7H40C42.21 7 44 8.79 44 11V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V6Z" fill="#E5D55B"></path>
+              <path d="M4 13H44V34C44 36.21 42.21 38 40 38H8C5.79 38 4 36.21 4 34V13Z" fill="#194E34"></path>
+            </svg>
+            <div class="flex flex-col">
+              <h3 class="font-body text-[15px] font-semibold text-forest-green">Higher Secondary — Science &amp; Math</h3>
+              <p class="font-body text-label-sm italic text-forest-green/80">Mumbai • 2021 — 2023</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Languages: 3 Pill Buttons/Boxes -->
+      <div class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-forest-green">Languages</h2>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <span class="px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">English — Fluent</span>
+          <span class="px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Hindi — Native</span>
+          <span class="px-gutter-lg py-gutter-sm rounded-full bg-forest-green text-meadow-cream font-body text-label-lg">Urdu — Conversational</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-0 w-full mt-gutter-lg lg:-mt-56 pt-36 sm:pt-44 lg:pt-[370px] overflow-hidden select-none">
+    <!-- Back Layer: Seamless Slow-Flowing Pink Clouds Across Entire Footer -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-12 sm:bottom-16 lg:bottom-20 w-full overflow-hidden">
+      <div class="cloud-track-slow flex w-[200%] items-end opacity-75">
+        <div class="flex w-1/2 items-end justify-around gap-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[190px] sm:h-[250px] lg:h-[340px] w-1/2 object-contain shrink-0 -mr-12" style="filter: hue-rotate(-14deg) saturate(1.25);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[210px] sm:h-[270px] lg:h-[370px] w-1/2 object-contain shrink-0 scale-x-[-1] -ml-12" style="filter: hue-rotate(-10deg) saturate(1.2);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+        </div>
+        <div class="flex w-1/2 items-end justify-around gap-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[190px] sm:h-[250px] lg:h-[340px] w-1/2 object-contain shrink-0 -mr-12" style="filter: hue-rotate(-14deg) saturate(1.25);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[210px] sm:h-[270px] lg:h-[370px] w-1/2 object-contain shrink-0 scale-x-[-1] -ml-12" style="filter: hue-rotate(-10deg) saturate(1.2);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+        </div>
+      </div>
+    </div>
+
+    <!-- Front Layer: Seamless Flowing Pastel Pink Clouds Across Entire Footer -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-8 sm:bottom-12 lg:bottom-14 w-full overflow-hidden">
+      <div class="cloud-track flex w-[200%] items-end opacity-90">
+        <div class="flex w-1/2 items-end justify-between">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[160px] sm:h-[210px] lg:h-[290px] w-[42%] object-contain shrink-0" style="filter: hue-rotate(-18deg) saturate(1.3);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[185px] sm:h-[240px] lg:h-[330px] w-[44%] object-contain shrink-0 scale-x-[-1]" style="filter: hue-rotate(-12deg) saturate(1.25);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[150px] sm:h-[195px] lg:h-[260px] w-[36%] object-contain shrink-0 -ml-16" style="filter: hue-rotate(-16deg) saturate(1.28);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+        </div>
+        <div class="flex w-1/2 items-end justify-between">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[160px] sm:h-[210px] lg:h-[290px] w-[42%] object-contain shrink-0" style="filter: hue-rotate(-18deg) saturate(1.3);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[185px] sm:h-[240px] lg:h-[330px] w-[44%] object-contain shrink-0 scale-x-[-1]" style="filter: hue-rotate(-12deg) saturate(1.25);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCASAVN92XTa0VYwN0m1-W8OUuJ53pdPOIwe-h0QHS42NKf48Yw-o05x17-bQXb02HRA8_rsfIaf5RgPF5-6SmtnrjY-9OyM2DvyiGoq2b9145UgvoWPni7vSxPNBBxRVXX6GnuCn7CYroiXlAzHRey4lybsiFzMhqEkEkOU5yRIFtz-v3rcXuQ_qT5HPksbAr6WWVy6bw4yken1P3czEuDzK23O_gF5nMEDvzWZ31hSpwo0pSZj2JIw-BWGLNbil08Hw" alt class="h-[150px] sm:h-[195px] lg:h-[260px] w-[36%] object-contain shrink-0 -ml-16" style="filter: hue-rotate(-16deg) saturate(1.28);" data-stitch-original-src="f07f9a7320b3d79c===../../images/about_footer_clouds_only.png">
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-width painterly meadow horizon extending the illustration's grass edge-to-edge -->
+    <svg aria-hidden="true" viewBox="0 0 1440 160" preserveAspectRatio="none" class="relative z-10 w-full h-24 sm:h-28 md:h-36 block">
+      <path d="M0,96 C240,68 480,104 760,72 C1040,40 1240,24 1440,36 L1440,160 L0,160 Z" fill="#E8DF56"></path>
+      <path d="M0,118 C280,92 540,122 860,94 C1120,72 1300,64 1440,72 L1440,160 L0,160 Z" fill="#9FD148"></path>
+    </svg>
+
+    <!-- Sky-removed clouds, cat, and meadow cutout anchored on the right -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8octCRbXZhE6LQ7u20597ZZqPlrJEBQNpkc725q6L-xQmFdueHbic-RnIUYbb7d3UNfw8zlr2eEQuv2oSQ_Yu8_foFGUk6saYWWEN9A2-iW61LJIsveOgTFSjkPUMxLD4NFKFfMBdTvA1GeNLxZzlst18pidCgcE9sRudJHbVS5vFB36_SOdGFwYIy-mLkYj9U_IHr3tH_3qv6iHBYHhVw04-4Wov5K13K6GKqR_aV-XjhcdpjK2kiMjKjP--" alt="Pastel clouds and green meadow illustration" class="pointer-events-none relative z-20 -mt-[230px] sm:-mt-[290px] lg:-mt-[510px] ml-auto mr-0 md:mr-[2%] h-[230px] sm:h-[290px] lg:h-[510px] w-auto max-w-none object-contain block" style="-webkit-mask-image: linear-gradient(to right, transparent 0%, black 14%, black 94%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 14%, black 94%, transparent 100%);" data-stitch-original-src="35aa549ec5e0bbfd===../../images/about_footer_meadow.png">
+  </footer>
+
+
+</body></html>

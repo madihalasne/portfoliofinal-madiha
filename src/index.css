@@ -1,0 +1,495 @@
+@import "tailwindcss";
+
+html {
+  scrollbar-gutter: stable;
+}
+
+@theme {
+  --color-forest-green: #194E34;
+  --color-meadow-cream: #E4F6C5;
+  --color-primary: #194E34;
+  --color-on-primary: #E4F6C5;
+  --color-secondary: #E4F6C5;
+  --color-on-secondary: #194E34;
+  --color-surface: #E4F6C5;
+  --color-on-surface: #194E34;
+  --color-on-surface-variant: #194E34;
+  --color-surface-container-low: #E4F6C5;
+  --color-surface-container: #E4F6C5;
+  --color-surface-container-high: #D7E9B9;
+  --color-outline: #194E34;
+  --color-outline-variant: #86976C;
+
+  --font-display: "Caesar Dressing", sans-serif;
+  --font-headline: "Mansalva", sans-serif;
+  --font-nav: "Mansalva", sans-serif;
+  --font-subtitle: "Poppins", sans-serif;
+  --font-body: "Poppins", sans-serif;
+  --font-label: "Cal Sans", sans-serif;
+  --font-englebert: "Englebert", cursive;
+  --font-terminal: "VT323", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 40px;
+
+  --radius-sm: 8px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+
+  --text-display-hero: 142px;
+  --text-display-hero--line-height: 1.05;
+  --text-display-hero--letter-spacing: 0px;
+  --text-display-hero--font-weight: 400;
+  --text-display-hero-mobile: 32px;
+  --text-display-hero-mobile--line-height: 1.1;
+  --text-display-hero-mobile--letter-spacing: 0px;
+  --text-display-hero-mobile--font-weight: 400;
+  --text-display-lg: 72px;
+  --text-display-lg--line-height: 1.1;
+  --text-display-lg--letter-spacing: 0px;
+  --text-display-lg--font-weight: 400;
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 1.15;
+  --text-display-lg-mobile--letter-spacing: 0px;
+  --text-display-lg-mobile--font-weight: 400;
+  --text-headline-lg: 44px;
+  --text-headline-lg--line-height: 1.15;
+  --text-headline-lg--letter-spacing: 0px;
+  --text-headline-lg--font-weight: 400;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 1.2;
+  --text-headline-lg-mobile--letter-spacing: 0px;
+  --text-headline-lg-mobile--font-weight: 400;
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 1.25;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 400;
+  --text-nav-link: 23px;
+  --text-nav-link--line-height: 25px;
+  --text-nav-link--letter-spacing: 0px;
+  --text-nav-link--font-weight: 400;
+  --text-subtitle-lg: 24px;
+  --text-subtitle-lg--line-height: 1.35;
+  --text-subtitle-lg--letter-spacing: -0.2px;
+  --text-subtitle-lg--font-weight: 400;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 1.55;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.6;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 400;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 400;
+}
+
+@utility duration-state-change {
+  transition-duration: 150ms;
+}
+
+@utility duration-surface-enter {
+  transition-duration: 300ms;
+}
+
+@utility ease-state-change {
+  transition-timing-function: ease-out;
+}
+
+@utility ease-surface-enter {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.font-terminal {
+  font-family: "VT323", monospace;
+}
+
+.font-cal-sans {
+  font-family: "Cal Sans", sans-serif;
+}
+
+.font-englebert {
+  font-family: "Englebert", cursive;
+}
+
+.hero-shadow {
+  filter: drop-shadow(0px 7px 4px rgba(0, 0, 0, 0.25));
+}
+
+.nav-shadow {
+  text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.nav-night-shadow {
+  text-shadow: 0 2px 8px rgba(7, 18, 34, 0.75);
+}
+
+/* About Page Clouds */
+@keyframes cloudFlow {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes cloudFlowSlow {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.cloud-track {
+  animation: cloudFlow 46s linear infinite;
+  will-change: transform;
+}
+
+.cloud-track-slow {
+  animation: cloudFlowSlow 68s linear infinite;
+  will-change: transform;
+}
+
+/* Projects Page Boatman Oars & Water Mixing */
+@keyframes oarLeftSwing {
+  0%, 100% {
+    transform: rotate(-11deg);
+  }
+  50% {
+    transform: rotate(13deg);
+  }
+}
+
+@keyframes oarRightSwing {
+  0%, 100% {
+    transform: rotate(11deg);
+  }
+  50% {
+    transform: rotate(-13deg);
+  }
+}
+
+@keyframes waterMixPulse {
+  0%, 100% {
+    transform: scale(0.86);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0.85;
+  }
+}
+
+.oar-left-anim {
+  transform-origin: 255px 144px;
+  animation: oarLeftSwing 2.6s ease-in-out infinite;
+}
+
+.oar-right-anim {
+  transform-origin: 277px 162px;
+  animation: oarRightSwing 2.6s ease-in-out infinite;
+}
+
+.water-mix-spot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: waterMixPulse 2.6s ease-in-out infinite;
+}
+
+.water-mix-spot-delayed {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: waterMixPulse 2.6s ease-in-out 1.3s infinite;
+}
+
+/* Continuous 3-Card Conveyor Motion */
+@keyframes projectMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: projectMarquee 26s linear infinite;
+}
+
+.marquee-viewport:hover .marquee-track,
+.marquee-viewport:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+.project-card {
+  width: 340px;
+  flex-shrink: 0;
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 280ms ease, border-color 280ms ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.025);
+  box-shadow: 0 22px 44px rgba(15, 53, 102, 0.24);
+}
+
+.project-card:active {
+  transform: translateY(-2px) scale(0.99);
+}
+
+/* Backgroundless Filter Tabs */
+.filter-tab {
+  background: transparent;
+  border: none;
+  position: relative;
+  transition: color 200ms ease, transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.filter-tab:hover {
+  transform: translateY(-2px);
+}
+
+.filter-tab:active {
+  transform: scale(0.96);
+}
+
+.filter-tab::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 2.5px;
+  border-radius: 999px;
+  background-color: #133c73;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.filter-tab[aria-pressed="true"]::after,
+.filter-tab:hover::after {
+  transform: scaleX(1);
+}
+
+/* Skills Dock */
+.dock-icon-btn {
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 240ms ease;
+}
+
+.dock-icon-btn:hover {
+  transform: translateY(-6px) scale(1.07);
+}
+
+.dock-icon-btn:active {
+  transform: translateY(-1px) scale(0.95);
+}
+
+.dock-icon-btn[aria-current="page"] {
+  transform: translateY(-5px) scale(1.08);
+}
+
+.dock-icon-btn[aria-current="page"] > span:first-child {
+  box-shadow: 0 0 0 3px #E4F6C5, 0 10px 26px rgba(0, 0, 0, 0.58);
+}
+
+.meadow-flower {
+  cursor: pointer;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.45));
+  transition: filter 240ms ease;
+}
+
+.meadow-flower:hover {
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.9));
+}
+
+/* Experience House Glow */
+@keyframes houseLanternPulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.house-glow {
+  background: radial-gradient(
+    circle,
+    rgba(255, 224, 130, 0.62) 0%,
+    rgba(255, 196, 80, 0.3) 42%,
+    rgba(255, 196, 80, 0) 72%
+  );
+  filter: blur(8px);
+  animation: houseLanternPulse 3.2s ease-in-out infinite;
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1), filter 280ms ease, opacity 280ms ease;
+}
+
+.house-hotspot:hover .house-glow,
+.house-hotspot:focus-visible .house-glow,
+.house-hotspot[data-active="true"] .house-glow {
+  animation: none;
+  opacity: 1;
+  background: radial-gradient(
+    circle,
+    rgba(255, 238, 175, 0.94) 0%,
+    rgba(255, 205, 95, 0.56) 48%,
+    rgba(255, 196, 80, 0) 76%
+  );
+  filter: blur(11px);
+  transform: scale(1.22);
+}
+
+/* Smooth Page & Component Transitions */
+@keyframes routeCrossfadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.page-enter-fade {
+  animation: routeCrossfadeIn 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes skillsSwapIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes skillTileIn {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes heroEnterUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalBackdropIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes modalCardIn {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes cardPopIn {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+
+.skills-content-enter {
+  animation: skillsSwapIn 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.skill-tile-enter {
+  animation: skillTileIn 340ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-enter-up {
+  animation: heroEnterUp 480ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.modal-backdrop-enter {
+  animation: modalBackdropIn 220ms ease-out both;
+}
+
+.modal-card-enter {
+  animation: modalCardIn 300ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.card-pop-enter {
+  animation: cardPopIn 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud-track,
+  .cloud-track-slow,
+  .oar-left-anim,
+  .oar-right-anim,
+  .water-mix-spot,
+  .water-mix-spot-delayed,
+  .marquee-track,
+  .house-glow,
+  .page-enter-fade,
+  .skills-content-enter,
+  .skill-tile-enter,
+  .hero-enter-up,
+  .modal-backdrop-enter,
+  .modal-card-enter,
+  .card-pop-enter {
+    animation: none !important;
+  }
+}
