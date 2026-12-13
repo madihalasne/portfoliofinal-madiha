@@ -176,58 +176,6 @@ html {
   will-change: transform;
 }
 
-/* Projects Page Boatman Oars & Water Mixing */
-@keyframes oarLeftSwing {
-  0%, 100% {
-    transform: rotate(-11deg);
-  }
-  50% {
-    transform: rotate(13deg);
-  }
-}
-
-@keyframes oarRightSwing {
-  0%, 100% {
-    transform: rotate(11deg);
-  }
-  50% {
-    transform: rotate(-13deg);
-  }
-}
-
-@keyframes waterMixPulse {
-  0%, 100% {
-    transform: scale(0.86);
-    opacity: 0.35;
-  }
-  50% {
-    transform: scale(1.18);
-    opacity: 0.85;
-  }
-}
-
-.oar-left-anim {
-  transform-origin: 255px 144px;
-  animation: oarLeftSwing 2.6s ease-in-out infinite;
-}
-
-.oar-right-anim {
-  transform-origin: 277px 162px;
-  animation: oarRightSwing 2.6s ease-in-out infinite;
-}
-
-.water-mix-spot {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: waterMixPulse 2.6s ease-in-out infinite;
-}
-
-.water-mix-spot-delayed {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: waterMixPulse 2.6s ease-in-out 1.3s infinite;
-}
-
 /* Continuous 3-Card Conveyor Motion */
 @keyframes projectMarquee {
   0% {
@@ -477,10 +425,6 @@ html {
 @media (prefers-reduced-motion: reduce) {
   .cloud-track,
   .cloud-track-slow,
-  .oar-left-anim,
-  .oar-right-anim,
-  .water-mix-spot,
-  .water-mix-spot-delayed,
   .marquee-track,
   .house-glow,
   .page-enter-fade,

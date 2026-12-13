@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Check, Download, Printer, X } from 'lucide-react';
+import { usePortfolio } from '../context/PortfolioContext';
 import { EDUCATION_LIST, EXPERIENCES_LIST, LANGUAGES_LIST } from '../data/portfolioData';
 
 interface CvModalProps {
@@ -34,6 +35,7 @@ ${LANGUAGES_LIST.join(' | ')}
 `;
 
 export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
+  const { playTap } = usePortfolio();
   const [downloaded, setDownloaded] = useState(false);
 
   useEffect(() => {
@@ -53,6 +55,7 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
 
   const handleDownloadFile = () => {
+    playTap();
     const blob = new Blob([CV_TEXT_CONTENT], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
@@ -67,6 +70,7 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
   };
 
   const handlePrint = () => {
+    playTap();
     window.print();
   };
 

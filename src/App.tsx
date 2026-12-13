@@ -4,6 +4,7 @@
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { PortfolioProvider, usePortfolio } from './context/PortfolioContext';
 import { IMAGES } from './data/portfolioData';
 import { AboutPage } from './pages/AboutPage';
 import { ExperiencePage } from './pages/ExperiencePage';
@@ -68,7 +69,7 @@ interface OutgoingSnapshot {
   scrollY: number;
 }
 
-export default function App() {
+function AppContent() {
   const [route, setRoute] = useState<PageRoute>(() => getRouteFromLocation());
   const [activeKey, setActiveKey] = useState<number>(0);
   const [shouldAnimateEnter, setShouldAnimateEnter] = useState<boolean>(false);
@@ -225,5 +226,13 @@ export default function App() {
         {renderPage(route)}
       </div>
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <PortfolioProvider>
+      <AppContent />
+    </PortfolioProvider>
   );
 }

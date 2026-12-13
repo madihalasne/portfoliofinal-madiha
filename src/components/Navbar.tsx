@@ -1,5 +1,6 @@
 import React from 'react';
 import { Home } from 'lucide-react';
+import { usePortfolio } from '../context/PortfolioContext';
 import type { PageRoute } from '../types/portfolio';
 
 export type NavTheme = 'landing' | 'about' | 'skills' | 'projects' | 'experience' | 'hobbies';
@@ -19,6 +20,8 @@ const NAV_ITEMS: { label: string; route: PageRoute; matchPrefix?: string }[] = [
 ];
 
 export const Navbar: React.FC<NavbarProps> = ({ theme, currentRoute, onNavigate }) => {
+  const { playTap } = usePortfolio();
+
   const isActive = (item: { route: PageRoute; matchPrefix?: string }) => {
     if (item.matchPrefix) {
       return currentRoute.startsWith(item.matchPrefix);
@@ -92,6 +95,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, currentRoute, onNavigate 
                 aria-current={active ? 'page' : undefined}
                 onClick={(e) => {
                   e.preventDefault();
+                  playTap();
                   onNavigate(item.route);
                 }}
                 className={getLinkClass(active)}
@@ -106,7 +110,10 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, currentRoute, onNavigate 
       {theme !== 'landing' && (
         <button
           type="button"
-          onClick={() => onNavigate('/')}
+          onClick={() => {
+            playTap();
+            onNavigate('/');
+          }}
           aria-label="Return to Landing Page"
           title="Back to Home"
           className={`group fixed bottom-5 left-5 z-40 h-10 px-3 rounded-full border backdrop-blur-md shadow-lg flex items-center justify-center gap-0 hover:gap-2 focus-visible:gap-2 transition-all duration-200 ease-out hover:scale-105 hover:-translate-y-0.5 hover:shadow-xl active:scale-95 cursor-pointer ${getHomeButtonClass()}`}

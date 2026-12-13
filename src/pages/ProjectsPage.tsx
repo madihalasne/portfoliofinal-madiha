@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Navbar } from '../components/Navbar';
 import { ResilientImage } from '../components/ResilientImage';
+import { usePortfolio } from '../context/PortfolioContext';
 import { IMAGES, PROJECTS_LIST } from '../data/portfolioData';
 import type { PageRoute, ProjectItem } from '../types/portfolio';
 
@@ -12,6 +13,7 @@ interface ProjectsPageProps {
 type ProjectFilter = 'all' | 'web' | 'design';
 
 export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavigate }) => {
+  const { playTap } = usePortfolio();
   const [filter, setFilter] = useState<ProjectFilter>('all');
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
 
@@ -30,6 +32,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavi
 
   const stepSelectedProject = (delta: number) => {
     if (!selectedProject || filteredProjects.length === 0) return;
+    playTap();
     const currentIdx = filteredProjects.findIndex((p) => p.id === selectedProject.id);
     const baseIdx = currentIdx >= 0 ? currentIdx : 0;
     const nextIdx = (baseIdx + delta + filteredProjects.length) % filteredProjects.length;
@@ -60,86 +63,21 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavi
 
   return (
     <div className="bg-white text-[#0F3566] min-h-dvh flex flex-col relative overflow-x-hidden">
-      {/* Boatman Illustration Spanning Bottom-Leftmost to Top-Rightmost + Swinging Oars + Water Ripples */}
+      {/* Storybook Paper Boat Stream Visual on Pure White Canvas */}
       <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 select-none overflow-hidden">
-        <div className="absolute -bottom-[150px] -left-[40px] w-[1380px] h-[1380px] -rotate-[4deg] origin-bottom-left">
-          <img
-            src={IMAGES.projectsBoatman}
-            alt=""
-            referrerPolicy="no-referrer"
-            className="w-full h-full object-contain mix-blend-multiply"
-          />
-          <svg viewBox="0 0 360 360" className="absolute inset-0 w-full h-full">
-            <g className="water-mix-spot">
-              <ellipse
-                cx="202"
-                cy="126"
-                rx="18"
-                ry="10"
-                fill="none"
-                stroke="#E0F4FF"
-                strokeWidth="2.4"
-                strokeDasharray="10 6"
-              />
-              <circle cx="202" cy="126" r="7" fill="#7DD3FC" fillOpacity="0.48" />
-            </g>
-            <g className="water-mix-spot-delayed">
-              <ellipse
-                cx="288"
-                cy="227"
-                rx="18"
-                ry="10"
-                fill="none"
-                stroke="#E0F4FF"
-                strokeWidth="2.4"
-                strokeDasharray="10 6"
-              />
-              <circle cx="288" cy="227" r="7" fill="#7DD3FC" fillOpacity="0.48" />
-            </g>
-
-            {/* Swinging Left Oar Handle & Blade */}
-            <g className="oar-left-anim">
-              <line
-                x1="255"
-                y1="144"
-                x2="205"
-                y2="127"
-                stroke="#F6C945"
-                strokeWidth="4.5"
-                strokeLinecap="round"
-              />
-              <ellipse
-                cx="200"
-                cy="125"
-                rx="12"
-                ry="6.5"
-                transform="rotate(18 200 125)"
-                fill="#F9D65C"
-              />
-            </g>
-
-            {/* Swinging Right Oar Handle & Blade */}
-            <g className="oar-right-anim">
-              <line
-                x1="277"
-                y1="162"
-                x2="287"
-                y2="220"
-                stroke="#F6C945"
-                strokeWidth="4.5"
-                strokeLinecap="round"
-              />
-              <ellipse
-                cx="288"
-                cy="226"
-                rx="6.5"
-                ry="12"
-                transform="rotate(-10 288 226)"
-                fill="#F9D65C"
-              />
-            </g>
-          </svg>
-        </div>
+        <img
+          src={IMAGES.projectsOrigamiStream}
+          alt=""
+          referrerPolicy="no-referrer"
+          className="w-full h-full object-cover object-[58%_55%] md:object-[65%_58%] opacity-90 mix-blend-multiply"
+        />
+        <div
+          className="absolute inset-x-0 top-0 h-[38%]"
+          style={{
+            background:
+              'linear-gradient(to bottom, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.4) 65%, rgba(255,255,255,0) 100%)',
+          }}
+        />
       </div>
 
       {/* Top-Left Header Navigation */}
@@ -170,7 +108,10 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavi
                     tabIndex={0}
                     role="button"
                     aria-label={`Open details for ${project.title}`}
-                    onClick={() => setSelectedProject(project)}
+                    onClick={() => {
+                      playTap();
+                      setSelectedProject(project);
+                    }}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
                         e.preventDefault();
@@ -182,11 +123,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavi
                     <ResilientImage
                       src={project.image}
                       alt={project.title}
-                      className={`absolute inset-0 w-full h-full transition-transform duration-500 ease-out group-hover:scale-105 ${
-                        project.image === IMAGES.projectsBoatman
-                          ? 'object-cover bg-white'
-                          : 'object-cover'
-                      }`}
+                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                       fallbackTitle={project.title}
                       fallbackClassName="bg-gradient-to-br from-[#133C73] to-[#081C3A] text-white"
                     />
@@ -248,7 +185,10 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavi
                 key={tab.id}
                 type="button"
                 aria-pressed={active}
-                onClick={() => setFilter(tab.id)}
+                onClick={() => {
+                  playTap();
+                  setFilter(tab.id);
+                }}
                 className={`filter-tab font-cal-sans text-[20px] [text-shadow:0_1px_6px_rgba(255,255,255,0.95)] cursor-pointer px-1 py-1 whitespace-nowrap shrink-0 ${
                   active ? 'text-[#092142]' : 'text-[#092142]/85 hover:text-[#092142]'
                 }`}
@@ -284,11 +224,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavi
               <ResilientImage
                 src={selectedProject.image}
                 alt={selectedProject.title}
-                className={`w-full h-full ${
-                  selectedProject.image === IMAGES.projectsBoatman
-                    ? 'object-contain bg-white'
-                    : 'object-cover'
-                }`}
+                className="w-full h-full object-cover"
                 fallbackTitle={selectedProject.title}
               />
             </div>

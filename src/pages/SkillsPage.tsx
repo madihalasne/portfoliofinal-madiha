@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Navbar } from '../components/Navbar';
+import { usePortfolio } from '../context/PortfolioContext';
 import { IMAGES } from '../data/portfolioData';
 import type { PageRoute, SkillsCategory } from '../types/portfolio';
 
@@ -387,6 +388,7 @@ const DesignSkillsGrid: React.FC = () => (
 );
 
 export const SkillsPage: React.FC<SkillsPageProps> = ({ category, currentRoute, onNavigate }) => {
+  const { playTap, playChime } = usePortfolio();
   const flowerLayerRef = useRef<HTMLDivElement | null>(null);
   const animationsRef = useRef<Animation[]>([]);
   const [terminalVisible, setTerminalVisible] = useState(true);
@@ -488,6 +490,7 @@ export const SkillsPage: React.FC<SkillsPageProps> = ({ category, currentRoute, 
   const meta = titleMap[category];
 
   const handleDockSelect = (targetRoute: PageRoute) => {
+    playTap();
     setTerminalVisible(true);
     onNavigate(targetRoute);
   };
@@ -537,7 +540,10 @@ export const SkillsPage: React.FC<SkillsPageProps> = ({ category, currentRoute, 
               </span>
               <button
                 type="button"
-                onClick={() => setTerminalVisible(false)}
+                onClick={() => {
+                  playTap();
+                  setTerminalVisible(false);
+                }}
                 aria-label="Minimize terminal window"
                 className="w-7 h-7 rounded bg-[#E36B6B] border border-white/25 flex items-center justify-center text-white text-sm font-bold leading-none hover:brightness-110 hover:rotate-90 active:scale-90 transition-all duration-200 cursor-pointer"
               >
@@ -562,7 +568,10 @@ export const SkillsPage: React.FC<SkillsPageProps> = ({ category, currentRoute, 
           <div className="card-pop-enter pointer-events-auto my-20">
             <button
               type="button"
-              onClick={() => setTerminalVisible(true)}
+              onClick={() => {
+                playChime(1);
+                setTerminalVisible(true);
+              }}
               className="px-6 py-3 rounded-2xl bg-[#0B1728]/80 backdrop-blur-md border border-meadow-cream/30 font-terminal text-[24px] text-meadow-cream shadow-xl hover:scale-105 hover:-translate-y-0.5 hover:border-meadow-cream/55 active:scale-95 transition-all duration-200 cursor-pointer"
             >
               Reopen {meta.path}

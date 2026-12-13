@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Check, Copy, ExternalLink, Mail, MapPin, Send, X } from 'lucide-react';
+import { usePortfolio } from '../context/PortfolioContext';
 
 interface ConnectModalProps {
   isOpen: boolean;
@@ -7,6 +8,7 @@ interface ConnectModalProps {
 }
 
 export const ConnectModal: React.FC<ConnectModalProps> = ({ isOpen, onClose }) => {
+  const { playTap, playChime } = usePortfolio();
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
@@ -37,6 +39,7 @@ export const ConnectModal: React.FC<ConnectModalProps> = ({ isOpen, onClose }) =
   const emailAddress = 'madiha.design.ds@gmail.com';
 
   const handleCopyEmail = async () => {
+    playTap();
     try {
       await navigator.clipboard.writeText(emailAddress);
       setCopied(true);
@@ -50,6 +53,7 @@ export const ConnectModal: React.FC<ConnectModalProps> = ({ isOpen, onClose }) =
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!name.trim() || !email.trim() || !message.trim()) return;
+    playChime(3);
     setSubmitted(true);
   };
 

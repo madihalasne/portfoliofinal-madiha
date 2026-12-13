@@ -7,14 +7,14 @@ import type {
 } from '../types/portfolio';
 
 export const IMAGES = {
-  landingBase: '/src/assets/images/meadow_puppies_hero_1797193647416.jpg',
+  landingBase: '/src/assets/images/meadow_puppies_enhanced_1797198489636.jpg',
   landingReveal: '/assets/aistudio/madiha_meadow_reveal.jpg_9ac69791.jpeg',
-  aboutPortrait: '/assets/aistudio/download_f1c52096.jpe',
+  aboutPortrait: '/src/assets/images/madiha_hijabi_clean.png',
   aboutFooterMeadow: '/assets/aistudio/about_footer_meadow_6b2ecb45.png',
   aboutFooterClouds: '/assets/aistudio/about_footer_clouds_only_eaf7a691.png',
   pastelCatMeadow: '/src/assets/images/pastel_cat_meadow_1797193651285.jpg',
   skillsNightMeadow: '/assets/aistudio/skills_night_meadow.jpg_0641efa0.jpeg',
-  projectsBoatman: '/src/assets/images/boatman_card_enhanced_1797195743178.jpg',
+  projectsOrigamiStream: '/src/assets/images/projects_origami_stream_1797198489618.jpg',
   experienceVillage: '/assets/aistudio/experience_houses_bg.jpg_7ca8e861.jpeg',
   hobbiesGolfCourse: '/src/assets/images/golf_course_hobbies_1797193649594.jpg',
 };
@@ -161,17 +161,17 @@ export const PROJECTS_LIST: ProjectItem[] = [
     accent: '#133C73',
   },
   {
-    id: 'boatman-sketchbook',
-    title: 'Boatman Motion Study',
+    id: 'origami-stream',
+    title: 'Paper Boat Stream',
     category: 'design',
     categoryLabel: 'Design',
     year: '2026',
-    shortDesc: 'Digital brushwork and interactive oar motion study crafted on iPad.',
+    shortDesc: 'Gouache-inspired drifting stream composition with folded paper boats.',
     fullDesc:
-      'An illustration and micro-motion experiment combining Adobe Fresco painterly layers with lightweight web animations for storytelling headers.',
-    tools: 'Adobe Fresco • Illustration • CSS',
+      'A calm botanical and origami stream illustration series combining painterly gouache brushwork, layered marine palettes, and playful editorial spacing.',
+    tools: 'Illustration • Color Studies • Figma',
     route: '/hobbies',
-    image: IMAGES.projectsBoatman,
+    image: IMAGES.projectsOrigamiStream,
     accent: '#1D5CA8',
   },
   {
@@ -249,7 +249,7 @@ export const EXPERIENCES_LIST: ExperienceItem[] = [
     info: 'Built the foundational team-based design experience that led to stepping into the Design Team Lead role the following year.',
     org: 'Debate and Dialogue Club',
     timeline: '2025 — 2026',
-    photo: IMAGES.projectsBoatman,
+    photo: IMAGES.projectsOrigamiStream,
     left: '48.5%',
     top: '75.5%',
     width: '6.5%',
@@ -299,7 +299,7 @@ export const HOBBIES_LIST: HobbyItem[] = [
   },
   {
     name: 'Clay Modeling',
-    img: IMAGES.projectsBoatman,
+    img: IMAGES.projectsOrigamiStream,
     x: '11%',
     y: '62%',
   },

@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { ConnectModal } from '../components/ConnectModal';
 import { CvModal } from '../components/CvModal';
 import { Navbar } from '../components/Navbar';
+import { usePortfolio } from '../context/PortfolioContext';
 import { IMAGES } from '../data/portfolioData';
 import type { PageRoute } from '../types/portfolio';
 
@@ -11,6 +12,7 @@ interface LandingPageProps {
 }
 
 export const LandingPage: React.FC<LandingPageProps> = ({ currentRoute, onNavigate }) => {
+  const { playTap } = usePortfolio();
   const revealRef = useRef<HTMLDivElement | null>(null);
   const [connectOpen, setConnectOpen] = useState(false);
   const [cvOpen, setCvOpen] = useState(false);
@@ -146,7 +148,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({ currentRoute, onNaviga
           >
             <button
               type="button"
-              onClick={() => setConnectOpen(true)}
+              onClick={() => {
+                playTap();
+                setConnectOpen(true);
+              }}
               className="group inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded-full bg-primary text-on-primary font-label text-label-lg transition-all duration-200 ease-out hover:-translate-y-0.5 hover:scale-[1.03] hover:shadow-[0_14px_30px_rgba(10,34,22,0.42)] active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-meadow-cream cursor-pointer whitespace-nowrap shrink-0"
             >
               <span>Let’s Connect</span>
@@ -160,7 +165,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({ currentRoute, onNaviga
 
             <button
               type="button"
-              onClick={() => setCvOpen(true)}
+              onClick={() => {
+                playTap();
+                setCvOpen(true);
+              }}
               className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded-full bg-secondary text-on-secondary font-label text-label-lg transition-all duration-200 ease-out hover:-translate-y-0.5 hover:scale-[1.03] hover:shadow-[0_14px_30px_rgba(10,34,22,0.28)] active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-meadow-cream cursor-pointer whitespace-nowrap shrink-0"
             >
               <span>Download CV</span>

@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
+import { Sparkles } from 'lucide-react';
 import { Navbar } from '../components/Navbar';
 import { ResilientImage } from '../components/ResilientImage';
+import { usePortfolio } from '../context/PortfolioContext';
 import { HOBBIES_LIST, IMAGES } from '../data/portfolioData';
 import type { PageRoute } from '../types/portfolio';
 
@@ -12,11 +14,19 @@ interface HobbiesPageProps {
 const START_POS = { x: '72%', y: '42%' };
 
 export const HobbiesPage: React.FC<HobbiesPageProps> = ({ currentRoute, onNavigate }) => {
+  const { exploredHobbies, markHobbyExplored, playPutt } = usePortfolio();
   const [currentIndex, setCurrentIndex] = useState<number>(-1);
   const [ballScaled, setBallScaled] = useState<boolean>(false);
 
   const activeHobby = currentIndex >= 0 ? HOBBIES_LIST[currentIndex] : null;
   const ballPos = activeHobby ? { x: activeHobby.x, y: activeHobby.y } : START_POS;
+  const allHobbiesExplored = exploredHobbies.length >= HOBBIES_LIST.length;
+
+  useEffect(() => {
+    if (activeHobby) {
+      markHobbyExplored(activeHobby.name);
+    }
+  }, [activeHobby, markHobbyExplored]);
 
   useEffect(() => {
     if (!ballScaled) return;
@@ -45,6 +55,7 @@ export const HobbiesPage: React.FC<HobbiesPageProps> = ({ currentRoute, onNaviga
   }, [currentIndex]);
 
   const handleActionClick = () => {
+    playPutt();
     setBallScaled(true);
     if (currentIndex < HOBBIES_LIST.length - 1) {
       setCurrentIndex((prev) => prev + 1);
@@ -54,6 +65,7 @@ export const HobbiesPage: React.FC<HobbiesPageProps> = ({ currentRoute, onNaviga
   };
 
   const handlePrevClick = () => {
+    playPutt();
     setBallScaled(true);
     setCurrentIndex((prev) => (prev > 0 ? prev - 1 : -1));
   };
@@ -77,7 +89,7 @@ export const HobbiesPage: React.FC<HobbiesPageProps> = ({ currentRoute, onNaviga
       <Navbar theme="hobbies" currentRoute={currentRoute} onNavigate={onNavigate} />
 
       {/* Centered "Hobbies" Heading + Interactive Golf Course Stage */}
-      <main className="relative z-10 flex-1 w-full flex items-center justify-center">
+      <main className="relative z-10 flex-1 w-full flex flex-col items-center justify-center gap-3">
         <h1
           className={`font-headline text-[54px] md:text-[72px] leading-none text-meadow-cream tracking-wide select-none transition-all duration-300 ease-out ${
             activeHobby ? 'opacity-25 scale-95' : 'opacity-100 scale-100'
@@ -88,6 +100,22 @@ export const HobbiesPage: React.FC<HobbiesPageProps> = ({ currentRoute, onNaviga
         >
           Hobbies
         </h1>
+        <div
+          className={`inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-label tracking-wide border backdrop-blur-md transition-all duration-300 ${
+            activeHobby ? 'opacity-0 pointer-events-none' : 'opacity-100'
+          } ${
+            allHobbiesExplored
+              ? 'bg-meadow-cream/25 border-meadow-cream/60 text-meadow-cream'
+              : 'bg-black/25 border-white/25 text-white/85'
+          }`}
+        >
+          <Sparkles className="w-3 h-3" />
+          <span>
+            {allHobbiesExplored
+              ? 'All 5 hobbies uncovered'
+              : `${exploredHobbies.length} / ${HOBBIES_LIST.length} greens explored`}
+          </span>
+        </div>
 
         {/* Golf Ball */}
         <div
@@ -156,6 +184,7 @@ export const HobbiesPage: React.FC<HobbiesPageProps> = ({ currentRoute, onNaviga
                     aria-label={hobby.name}
                     aria-current={idx === currentIndex ? 'step' : undefined}
                     onClick={() => {
+                      playPutt();
                       setBallScaled(true);
                       setCurrentIndex(idx);
                     }}

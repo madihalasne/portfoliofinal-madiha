@@ -1,6 +1,7 @@
 import React from 'react';
 import { Navbar } from '../components/Navbar';
 import { ResilientImage } from '../components/ResilientImage';
+import { usePortfolio } from '../context/PortfolioContext';
 import { EDUCATION_LIST, IMAGES, LANGUAGES_LIST, ORBIT_SKILLS } from '../data/portfolioData';
 import type { PageRoute, SkillsCategory } from '../types/portfolio';
 
@@ -10,7 +11,10 @@ interface AboutPageProps {
 }
 
 export const AboutPage: React.FC<AboutPageProps> = ({ currentRoute, onNavigate }) => {
+  const { playTap } = usePortfolio();
+
   const handleSkillClick = (target: SkillsCategory) => {
+    playTap();
     if (target === 'design') onNavigate('/skills/design');
     else if (target === 'personal') onNavigate('/skills/personal');
     else onNavigate('/skills');
@@ -32,7 +36,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ currentRoute, onNavigate }
               <ResilientImage
                 src={IMAGES.aboutPortrait}
                 alt="Pixel-art illustration of Madiha"
-                className="w-full h-full object-contain mix-blend-multiply"
+                className="w-full h-full object-contain"
                 fallbackTitle="Madiha"
               />
             </div>
@@ -60,7 +64,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ currentRoute, onNavigate }
               <ResilientImage
                 src={IMAGES.aboutPortrait}
                 alt="Pixel-art illustration of Madiha"
-                className="w-full h-full object-contain mix-blend-multiply"
+                className="w-full h-full object-contain"
                 fallbackTitle="Madiha"
               />
             </div>
