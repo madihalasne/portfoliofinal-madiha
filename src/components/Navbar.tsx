@@ -82,9 +82,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, currentRoute, onNavigate 
       <header className={headerClass}>
         <nav
           aria-label="Primary"
-          className={`w-full flex flex-wrap items-center ${
-            theme === 'projects' ? 'justify-center sm:justify-start' : 'justify-center sm:justify-end'
-          } gap-1.5 sm:gap-2.5 md:gap-3`}
+          className="w-full flex flex-wrap items-center justify-center sm:justify-end gap-1.5 sm:gap-2.5 md:gap-3"
         >
           {NAV_ITEMS.map((item) => {
             const active = isActive(item);

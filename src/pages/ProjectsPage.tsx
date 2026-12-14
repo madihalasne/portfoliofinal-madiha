@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Navbar } from '../components/Navbar';
 import { ResilientImage } from '../components/ResilientImage';
 import { usePortfolio } from '../context/PortfolioContext';
-import { IMAGES, PROJECTS_LIST } from '../data/portfolioData';
+import { PROJECTS_LIST } from '../data/portfolioData';
 import type { PageRoute, ProjectItem } from '../types/portfolio';
 
 interface ProjectsPageProps {
@@ -23,10 +23,10 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavi
   );
 
   const marqueeItems = useMemo(() => {
-    const baseSet =
-      filteredProjects.length >= 3
-        ? filteredProjects
-        : [...filteredProjects, ...filteredProjects];
+    const baseSet: ProjectItem[] = [];
+    while (baseSet.length < 6 && filteredProjects.length > 0) {
+      baseSet.push(...filteredProjects);
+    }
     return [...baseSet, ...baseSet];
   }, [filteredProjects]);
 
@@ -63,30 +63,13 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavi
 
   return (
     <div className="bg-white text-[#0F3566] min-h-dvh flex flex-col relative overflow-x-hidden">
-      {/* Storybook Paper Boat Stream Visual on Pure White Canvas */}
-      <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 select-none overflow-hidden">
-        <img
-          src={IMAGES.projectsOrigamiStream}
-          alt=""
-          referrerPolicy="no-referrer"
-          className="w-full h-full object-cover object-[58%_55%] md:object-[65%_58%] opacity-90 mix-blend-multiply"
-        />
-        <div
-          className="absolute inset-x-0 top-0 h-[38%]"
-          style={{
-            background:
-              'linear-gradient(to bottom, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.4) 65%, rgba(255,255,255,0) 100%)',
-          }}
-        />
-      </div>
-
-      {/* Top-Left Header Navigation */}
+      {/* Header Navigation */}
       <Navbar theme="projects" currentRoute={currentRoute} onNavigate={onNavigate} />
 
       {/* Main Content */}
-      <main className="relative z-10 w-full flex-1 flex flex-col items-center justify-center pt-6 pb-6 gap-7">
+      <main className="relative z-10 w-full flex-1 flex flex-col items-center justify-center pt-4 pb-8 gap-7">
         {/* Centered Heading & Light Description */}
-        <section className="max-w-[680px] mx-4 sm:mx-auto px-8 py-4 rounded-3xl bg-white/80 backdrop-blur-sm text-center flex flex-col items-center gap-3 shadow-sm">
+        <section className="max-w-[680px] mx-4 sm:mx-auto px-6 py-2 text-center flex flex-col items-center gap-3">
           <h1 className="font-headline text-[42px] md:text-[52px] leading-tight text-[#0F3566]">
             What I Do &amp; What I Make
           </h1>
@@ -96,10 +79,10 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ currentRoute, onNavi
           </p>
         </section>
 
-        {/* Moving Project Cards Conveyor */}
-        <section aria-label="Projects showcase" className="w-full max-w-[1076px] mx-auto px-2 sm:px-0">
-          <div className="marquee-viewport w-full overflow-hidden py-4">
-            <div key={filter} className="marquee-track gap-7">
+        {/* Full-Width Moving Project Cards Conveyor */}
+        <section aria-label="Projects showcase" className="w-full overflow-hidden">
+          <div className="marquee-viewport w-full overflow-hidden py-6">
+            <div key={filter} className="marquee-track gap-7 pr-7">
               {marqueeItems.map((project, idx) => {
                 const isMiddleFeatured = idx % 3 === 1;
                 return (

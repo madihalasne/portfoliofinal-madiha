@@ -8,15 +8,16 @@ import type {
 
 export const IMAGES = {
   landingBase: '/src/assets/images/meadow_puppies_enhanced_1797198489636.jpg',
-  landingReveal: '/assets/aistudio/madiha_meadow_reveal.jpg_9ac69791.jpeg',
+  landingReveal: '/src/assets/images/dark_meadow_reveal_enhanced_1797240053249.jpg',
   aboutPortrait: '/src/assets/images/madiha_hijabi_clean.png',
   aboutFooterMeadow: '/assets/aistudio/about_footer_meadow_6b2ecb45.png',
   aboutFooterClouds: '/assets/aistudio/about_footer_clouds_only_eaf7a691.png',
   pastelCatMeadow: '/src/assets/images/pastel_cat_meadow_1797193651285.jpg',
   skillsNightMeadow: '/assets/aistudio/skills_night_meadow.jpg_0641efa0.jpeg',
   projectsOrigamiStream: '/src/assets/images/projects_origami_stream_1797198489618.jpg',
-  experienceVillage: '/assets/aistudio/experience_houses_bg.jpg_7ca8e861.jpeg',
+  experienceVillage: '/src/assets/images/experience_village_enhanced_1797240988262.jpg',
   hobbiesGolfCourse: '/src/assets/images/golf_course_hobbies_1797193649594.jpg',
+  resumeImage: '/assets/aistudio/whatsapp_image_2026_12_01_at_1_11_49_am_9c60d9.jpg_b652d1ad.jpeg',
 };
 
 export const ORBIT_SKILLS: OrbitSkillItem[] = [
@@ -84,23 +85,23 @@ export const ORBIT_SKILLS: OrbitSkillItem[] = [
 
 export const EDUCATION_LIST: EducationItem[] = [
   {
-    title: 'B.Sc. in Data Science & Applications',
-    meta: 'Mumbai • 2023 — 2026',
+    title: 'B.E., Computer Science & Engineering (Data Science)',
+    meta: "Anjuman-I-Islam's Kalsekar Technical Campus • 2024 — 2028 • CGPA: 10.0",
   },
   {
-    title: 'Visual Design & Figma Practice',
-    meta: 'Independent Study • 2022 — Present',
+    title: '12th Std (HSC) — 74%',
+    meta: 'Anjuman-Islam Janjira High School & Jr. College of Science and Arts • 2022 — 2024',
   },
   {
-    title: 'Higher Secondary — Science & Math',
-    meta: 'Mumbai • 2021 — 2023',
+    title: '10th Std (SSC) — 9',
+    meta: 'Anjuman-Islam Janjira High School & Jr. College of Science and Arts',
   },
 ];
 
 export const LANGUAGES_LIST: string[] = [
+  'Urdu — Native',
   'English — Fluent',
-  'Hindi — Native',
-  'Urdu — Conversational',
+  'Hindi — Conversational',
 ];
 
 export const PROJECTS_LIST: ProjectItem[] = [

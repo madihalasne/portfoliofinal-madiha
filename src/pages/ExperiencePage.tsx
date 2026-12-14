@@ -151,7 +151,7 @@ export const ExperiencePage: React.FC<ExperiencePageProps> = ({ currentRoute, on
       className="min-h-dvh w-full text-[#FAFDF4] relative overflow-x-hidden flex flex-col"
       style={{
         background:
-          'linear-gradient(180deg, #0E2644 0%, #133256 38%, #183F67 74%, #153659 100%)',
+          'linear-gradient(180deg, #0E2644 0%, #133256 38%, #163D67 74%, #143456 100%)',
       }}
     >
       {/* Full-Sky Static Shiny Stars spanning top to mountain horizon */}

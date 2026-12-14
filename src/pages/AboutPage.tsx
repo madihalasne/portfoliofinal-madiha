@@ -32,7 +32,15 @@ export const AboutPage: React.FC<AboutPageProps> = ({ currentRoute, onNavigate }
         >
           {/* Desktop Tight Circular Orbit */}
           <div className="relative w-full max-w-[470px] min-h-[540px] hidden md:flex items-center justify-center">
-            <div className="w-48 h-72 aspect-[2/3] flex items-center justify-center transition-transform duration-300 ease-out hover:scale-[1.04]">
+            <div
+              className="w-48 h-72 aspect-[2/3] flex items-center justify-center transition-transform duration-300 ease-out hover:scale-[1.04]"
+              style={{
+                WebkitMaskImage:
+                  'linear-gradient(to bottom, black 0%, black 76%, rgba(0,0,0,0.55) 89%, transparent 100%)',
+                maskImage:
+                  'linear-gradient(to bottom, black 0%, black 76%, rgba(0,0,0,0.55) 89%, transparent 100%)',
+              }}
+            >
               <ResilientImage
                 src={IMAGES.aboutPortrait}
                 alt="Pixel-art illustration of Madiha"
@@ -60,7 +68,15 @@ export const AboutPage: React.FC<AboutPageProps> = ({ currentRoute, onNavigate }
 
           {/* Mobile Layout: Center Visual + Wrapped Skill Buttons */}
           <div className="w-full flex flex-col items-center gap-gutter-lg md:hidden">
-            <div className="w-40 h-60 aspect-[2/3] flex items-center justify-center transition-transform duration-300 ease-out hover:scale-[1.04]">
+            <div
+              className="w-40 h-60 aspect-[2/3] flex items-center justify-center transition-transform duration-300 ease-out hover:scale-[1.04]"
+              style={{
+                WebkitMaskImage:
+                  'linear-gradient(to bottom, black 0%, black 76%, rgba(0,0,0,0.55) 89%, transparent 100%)',
+                maskImage:
+                  'linear-gradient(to bottom, black 0%, black 76%, rgba(0,0,0,0.55) 89%, transparent 100%)',
+              }}
+            >
               <ResilientImage
                 src={IMAGES.aboutPortrait}
                 alt="Pixel-art illustration of Madiha"

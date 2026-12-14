@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ConnectModal } from '../components/ConnectModal';
 import { CvModal } from '../components/CvModal';
 import { Navbar } from '../components/Navbar';
 import { usePortfolio } from '../context/PortfolioContext';
@@ -14,7 +13,6 @@ interface LandingPageProps {
 export const LandingPage: React.FC<LandingPageProps> = ({ currentRoute, onNavigate }) => {
   const { playTap } = usePortfolio();
   const revealRef = useRef<HTMLDivElement | null>(null);
-  const [connectOpen, setConnectOpen] = useState(false);
   const [cvOpen, setCvOpen] = useState(false);
 
   useEffect(() => {
@@ -146,12 +144,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ currentRoute, onNaviga
             className="hero-enter-up flex flex-wrap items-center gap-gutter-md mt-gutter-lg pointer-events-auto"
             style={{ animationDelay: '220ms' }}
           >
-            <button
-              type="button"
-              onClick={() => {
-                playTap();
-                setConnectOpen(true);
-              }}
+            <a
+              href="mailto:madihalasne25@gmail.com"
+              onClick={() => playTap()}
               className="group inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded-full bg-primary text-on-primary font-label text-label-lg transition-all duration-200 ease-out hover:-translate-y-0.5 hover:scale-[1.03] hover:shadow-[0_14px_30px_rgba(10,34,22,0.42)] active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-meadow-cream cursor-pointer whitespace-nowrap shrink-0"
             >
               <span>Let’s Connect</span>
@@ -161,7 +156,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ currentRoute, onNaviga
               >
                 arrow_outward
               </span>
-            </button>
+            </a>
 
             <button
               type="button"
@@ -177,7 +172,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({ currentRoute, onNaviga
         </div>
       </main>
 
-      <ConnectModal isOpen={connectOpen} onClose={() => setConnectOpen(false)} />
       <CvModal isOpen={cvOpen} onClose={() => setCvOpen(false)} />
     </div>
   );
