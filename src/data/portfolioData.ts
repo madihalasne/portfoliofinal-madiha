@@ -93,7 +93,7 @@ export const EDUCATION_LIST: EducationItem[] = [
     meta: 'Anjuman-Islam Janjira High School & Jr. College of Science and Arts • 2022 — 2024',
   },
   {
-    title: '10th Std (SSC) — 9',
+    title: '10th Std (SSC) — 93%',
     meta: 'Anjuman-Islam Janjira High School & Jr. College of Science and Arts',
   },
 ];
